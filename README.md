@@ -2,12 +2,35 @@
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:030714,60:0A1A45,100:1D4ED8&height=140&section=header&text=Shaik%20Maimood&fontSize=36&fontColor=ffffff&desc=AI%20Engineer%20%7C%20Generative%20AI%20%7C%20RAG%20%7C%20AI%20Agents%20%7C%20LLMs&descSize=14&descAlignY=75&fontAlignY=42" alt="Shaik Maimood, AI Engineer" width="100%">
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/%F0%9F%A7%AD%20Planner-7C3AED?style=for-the-badge" alt="Planner agent"> ➜
-  <img src="https://img.shields.io/badge/%F0%9F%94%8E%20Retriever-2563EB?style=for-the-badge" alt="Retriever agent"> ➜
-  <img src="https://img.shields.io/badge/%F0%9F%92%BB%20Coder-0891B2?style=for-the-badge" alt="Coder agent"> ➜
-  <img src="https://img.shields.io/badge/%F0%9F%A7%90%20Critic-15803D?style=for-the-badge" alt="Critic agent">
-</p>
+<div align="center">
+
+<sub><b>⚙️ MY AGENTIC WORKFLOW</b> · plan → retrieve → build → verify</sub>
+
+```mermaid
+flowchart LR
+    U(["💬 Query"]) --> P["🧭 Planner"]
+    P --> H{"🙋 Human<br/>review"}
+    H -->|approved| R["🔎 Retriever"]
+    R --> C["💻 Coder"]
+    C --> Q["🧐 Critic"]
+    Q -.->|revise| C
+    Q -->|passed| O(["✅ Answer"])
+
+    classDef io fill:#0d1117,stroke:#5eead4,stroke-width:2px,color:#ffffff
+    classDef plan fill:#7c3aed,stroke:#c4b5fd,color:#ffffff
+    classDef human fill:#b45309,stroke:#fcd34d,color:#ffffff
+    classDef find fill:#2563eb,stroke:#93c5fd,color:#ffffff
+    classDef code fill:#0e7490,stroke:#67e8f9,color:#ffffff
+    classDef check fill:#15803d,stroke:#86efac,color:#ffffff
+    class U,O io
+    class P plan
+    class H human
+    class R find
+    class C code
+    class Q check
+```
+
+</div>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=5EEAD4&center=true&vCenter=true&width=600&lines=Generative+AI+%26+LLM+Applications;RAG+Pipelines+%26+Agentic+Systems;LLM+Fine-Tuning+with+QLoRA" alt="Generative AI, RAG, agentic systems and LLM fine-tuning">
