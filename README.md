@@ -1,67 +1,71 @@
-<div align="center">
+<p align="center">
+  <img src="./assets/banner.svg" alt="Shaik Maimood, AI Engineer" width="100%">
+</p>
 
-<img width="100%" alt="Mymudh Shaik, AI Engineer" src="./header.svg"/>
+<p align="center">
+  <a href="https://www.linkedin.com/in/mymudh-shaik-9b8726353"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:mymudhh@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://github.com/Mymudh"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mymudh-shaik-9b8726353/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mymudhh@gmail.com)
+## 👨‍💻 About Me
 
-</div>
+🔭 Building **LLM applications, RAG pipelines and agentic AI systems**<br>
+🌱 Exploring **Deep Learning, NLP, Computer Vision and LLM fine-tuning**<br>
+🏆 **96.3%** intent accuracy and **97%** Recall@4 across my recent projects<br>
+👯 Open to **AI Engineer roles** and ML/AI collaborations<br>
+💬 Ask me about **Python, Machine Learning and Generative AI**<br>
+🎓 B.Tech in Electronics & Communication Engineering
 
----
+## 🚀 Featured Projects
 
-## 🚀 About Me
-
-AI Engineer specializing in **Generative AI, RAG and agentic systems**, with hands-on experience building and deploying LLM applications.
-
-- 🎓 **B.Tech, Electronics & Communication Engineering**, St. Martin’s Engineering College, Hyderabad (2024–2028, expected)
-- 🧪 **15+ projects** across LLMs, machine learning and computer vision
-- 📍 Hyderabad, India
-- 🎯 **Seeking:** AI Engineer roles building reliable, scalable AI solutions
-
-| 96.3% | 97% | 95% |
-|:---:|:---:|:---:|
-| Intent accuracy<br><sub>QLoRA support model</sub> | Recall@4<br><sub>AgentDesk</sub> | Faithfulness<br><sub>AgentDesk</sub> |
+| Project | Highlights | Links |
+|---|---|---|
+| **AgentDesk**<br>Multi-agent research platform | 6 LangGraph agents, MCP server, human-in-the-loop<br>97% Recall@4 · 95% faithfulness | [Demo](https://frontend-psi-three-35.vercel.app/) · [Code](https://github.com/Mymudh/agentdesk-multi-agent-research-platform) |
+| **Support LLM Fine-Tuning**<br>Qwen3-8B + QLoRA | Intent accuracy 80.1% → 96.3%<br>on 216 held-out tickets | [Demo](https://customer-support-llm-finetuning-qlora-vercel-fronten-rjeqyjgh2.vercel.app/) · [Code](https://github.com/Mymudh/customer-support-llm-finetuning-qlora) |
+| **AI Coding Assistant**<br>Gemini + FastAPI + React | Real-time streaming, 3 prompt modes,<br>automatic model fallback | [Demo](https://ai-coding-agent-omega-six.vercel.app/) · [Code](https://github.com/Mymudh/agentic-software-development-assistant) |
+| **Document Intelligence**<br>RAG over PDFs | FAISS semantic search with<br>file and page citations | [Demo](https://ai-document-chat-rag.vercel.app/) · [Code](https://github.com/Mymudh/enterprise-document-intelligence) |
 
 ## 💼 Experience
 
-**AI/ML Intern · Nexvia Technologies** (Oct – Nov 2026)
-- Built a real-time fraud detection platform (XGBoost, PyTorch Geometric, Kafka, FastAPI) with 95%+ recall and sub-100 ms latency.
-- Built an autonomous driving perception stack (YOLO, ByteTrack, MiDaS, CARLA), cutting latency by 40% to reach 30+ FPS.
-- Developed a bounded dual-stream RAG pipeline with parallel retrieval.
-
-**AI/ML Intern · IIIT Hyderabad, iHub-Data** (Sep – Nov 2026)
-- Built LLM applications with LangChain and LangGraph and deployed 3 AI projects.
-- Benchmarked 50+ queries: 90%+ SQL accuracy, 2.5 s average response time.
-
-**AI/ML Program Associate · IIIT Hyderabad, iHub-Data** (Feb – Aug 2026)
-- Completed a 24-week in-person AI/ML program and delivered 4 end-to-end projects.
-- AI Attendance System (95%+ accuracy), AI Gym Coach (90%+ rep counting), Resume ATS Analyzer (85% match accuracy) and Neural Style Transfer.
+- **AI/ML Intern, Nexvia Technologies** (Oct – Nov 2026): real-time fraud detection (95%+ recall, under 100 ms) and autonomous driving perception (30+ FPS)
+- **AI/ML Intern, iHub-Data, IIIT Hyderabad** (Sep – Nov 2026): LLM apps with LangChain and LangGraph, 90%+ SQL accuracy
+- **AI/ML Program Associate, iHub-Data, IIIT Hyderabad** (Feb – Aug 2026): 24-week program, 4 end-to-end AI projects
 
 ## 🧰 Tech Stack
 
-<div align="center">
+**Languages**
 
-<img width="100%" alt="AI Agents, Multi-Agent Systems, LangGraph, LangChain, MCP, Tool Calling, LLMs, NLP, Prompt Engineering, Gemini API, OpenAI API, Hugging Face, RAG, Agentic RAG, Embeddings, FAISS, ChromaDB, Semantic Search, PEFT, LoRA, QLoRA, Transfer Learning, LLM Evaluation, LLM-as-a-Judge, PyTorch, scikit-learn, XGBoost, CNN, Hyperparameter Tuning, OpenCV, YOLO, MediaPipe, Python, C++, SQL, FastAPI, REST APIs, Docker, n8n, Vercel, Render, AWS EC2, AWS S3, AWS Bedrock, MLflow, Weights &amp; Biases, Langfuse, LangSmith, PostgreSQL, MySQL, Kafka, NumPy, Pandas, Matplotlib, Streamlit, Git, GitHub, Google Colab" src="./tech-stack.svg"/>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-</div>
+**Generative AI & Agents**
 
-## 📊 GitHub Activity
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white) ![LlamaIndex](https://img.shields.io/badge/LlamaIndex-7B61FF?style=for-the-badge) ![MCP](https://img.shields.io/badge/MCP-111827?style=for-the-badge) ![AI Agents](https://img.shields.io/badge/AI%20Agents-7C3AED?style=for-the-badge) ![Tool Calling](https://img.shields.io/badge/Tool%20Calling-2563EB?style=for-the-badge) ![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-9333EA?style=for-the-badge) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black) ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge) ![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white) ![Anthropic](https://img.shields.io/badge/Anthropic-191919?style=for-the-badge&logo=anthropic&logoColor=white)
 
-<div align="center">
+**RAG & Fine-Tuning**
 
-![3D contributions](./profile-3d-contrib/profile-night-rainbow.svg)
+![RAG](https://img.shields.io/badge/RAG-6C5CE7?style=for-the-badge) ![Embeddings](https://img.shields.io/badge/Embeddings-6366F1?style=for-the-badge) ![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge) ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6B35?style=for-the-badge) ![PEFT](https://img.shields.io/badge/PEFT-0891B2?style=for-the-badge) ![LoRA](https://img.shields.io/badge/LoRA-0F766E?style=for-the-badge) ![QLoRA](https://img.shields.io/badge/QLoRA-15803D?style=for-the-badge)
 
-![Streak](https://streak-stats.demolab.com?user=Mymudh&theme=tokyonight&hide_border=true)
+**ML, Deep Learning & Vision**
 
-![Snake animation](./dist/github-snake-dark.svg)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-1D6FA5?style=for-the-badge) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white) ![YOLO](https://img.shields.io/badge/YOLO-111F68?style=for-the-badge) ![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=mediapipe&logoColor=white) ![Dlib](https://img.shields.io/badge/Dlib-008000?style=for-the-badge) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge) ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
 
-</div>
+**Backend & Databases**
 
----
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white) ![Dash](https://img.shields.io/badge/Dash-008DE4?style=for-the-badge&logo=plotly&logoColor=white) ![REST API](https://img.shields.io/badge/REST%20API-009688?style=for-the-badge) ![Kafka](https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 
+**Cloud, MLOps & Tools**
 
-<div align="center">
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Render](https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white) ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white) ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white) ![Weights & Biases](https://img.shields.io/badge/Weights%20%26%20Biases-B8860B?style=for-the-badge&logo=weightsandbiases&logoColor=white) ![Langfuse](https://img.shields.io/badge/Langfuse-0A0A0A?style=for-the-badge) ![LangSmith](https://img.shields.io/badge/LangSmith-1C3C3C?style=for-the-badge) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white) ![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge) ![PyCharm](https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-44A833?style=for-the-badge&logo=anaconda&logoColor=white)
 
-**Open to AI Engineer, ML Engineer and Generative AI opportunities**
+## 🎓 Education & Certifications
 
-</div>
+**B.Tech, Electronics & Communication Engineering**, St. Martin's Engineering College (2024 – 2028, expected)
+
+[AI/ML Training, IIIT Hyderabad](https://drive.google.com/file/d/1pMYZOwH8XKyU6sN_xFD-9D4mpeJ7N5in/view?usp=sharing) · [Oracle Foundations Associate](https://drive.google.com/file/d/1s1V6XKRVNUE6jgs3xsnsocCbB8c22btO/view?usp=sharing) · [Intro to Generative AI](https://drive.google.com/file/d/1iD38y3n3ZMMcSMHm1n3YI-2WRvcq1hkr/view?usp=sharing) · [Prime AI/ML](https://drive.google.com/file/d/1T63VjQoXEEg3Cr9LWyGOSNoApMMl8khF/view?usp=sharing)
+
+## 📊 3D Contributions
+
+<p align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" width="100%">
+</p>
