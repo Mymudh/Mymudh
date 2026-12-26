@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:020617,35:1E1B4B,70:4C1D95,100:0E7490&height=200&text=AGENTIC%20AI%20ENGINEER&fontSize=44&fontColor=ffffff&animation=twinkling&fontAlignY=42&desc=%F0%9F%A4%96%20Shaik%20Maimood%20%20%E2%80%A2%20%20Multi-Agent%20Systems%20%20%E2%80%A2%20%20RAG%20%20%E2%80%A2%20%20LLMs&descSize=18&descAlignY=68" alt="Shaik Maimood, Agentic AI Engineer" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,60:0F2A5F,100:2563EB&height=150&section=header&text=Shaik%20Maimood&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=32&desc=Agentic%20AI%20Engineer%20%20%7C%20%20Generative%20AI%20%20%7C%20%20RAG%20%20%7C%20%20LLMs&descSize=15&descAlignY=56" alt="Shaik Maimood, Agentic AI Engineer" width="100%">
 </p>
 
 <p align="center">
@@ -114,9 +114,16 @@
 
 ## 🎓 Education
 
-| <sub>Degree</sub> | <sub>Institution</sub> | <sub>Duration</sub> |
-|:---|:---|:---:|
-| <sub><b>B.Tech, Electronics &amp; Communication Engineering</b></sub> | <sub>St. Martin’s Engineering College, Hyderabad</sub> | <sub>2024 – 2028 (expected)</sub> |
+<table width="100%">
+<tr>
+<td width="180" align="center"><img src="https://img.shields.io/badge/2024%20--%202028-7C3AED?style=for-the-badge" alt="2024 - 2028"><br><sub>expected graduation</sub></td>
+<td width="820">
+<sub>🎓 <b>B.Tech, Electronics &amp; Communication Engineering</b></sub><br>
+<sub>🏫 St. Martin’s Engineering College, Hyderabad</sub><br>
+<img src="https://img.shields.io/badge/Branch-ECE-2563EB?style=flat-square&labelColor=0d1117" alt="Branch ECE"> <img src="https://img.shields.io/badge/Degree-B.Tech-0891B2?style=flat-square&labelColor=0d1117" alt="Degree B.Tech"> <img src="https://img.shields.io/badge/CGPA-7.6%20%2F%2010-15803D?style=flat-square&labelColor=0d1117" alt="CGPA 7.6 / 10"> <img src="https://img.shields.io/badge/Focus-AI%20%2F%20ML-DB2777?style=flat-square&labelColor=0d1117" alt="Focus AI / ML">
+</td>
+</tr>
+</table>
 
 ## 📜 Certifications
 
