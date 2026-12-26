@@ -1,9 +1,9 @@
-<p align="center"><img src="https://github.com/user-attachments/assets/1f014b87-e1f2-4f48-bb07-2ec82cfcb0d0" width="650" alt="Shaik Maimood, AI Engineer"></p>
+<p align="center"><img src="https://github.com/user-attachments/assets/1f014b87-e1f2-4f48-bb07-2ec82cfcb0d0" width="550" alt="Shaik Maimood, AI Engineer"></p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mymudh-shaik-9b8726353"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="mailto:mymudhh@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://github.com/Mymudh"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://www.linkedin.com/in/mymudh-shaik-9b8726353"><img src="https://img.shields.io/badge/LinkedIn-1D4ED8?style=flat-square&labelColor=050B1A" alt="LinkedIn" height="24"></a>
+  <a href="mailto:mymudhh@gmail.com"><img src="https://img.shields.io/badge/Email-1E40AF?style=flat-square&labelColor=050B1A&logo=gmail&logoColor=60A5FA" alt="Email" height="24"></a>
+  <a href="https://github.com/Mymudh"><img src="https://img.shields.io/badge/GitHub-0F2A5F?style=flat-square&labelColor=050B1A&logo=github&logoColor=60A5FA" alt="GitHub" height="24"></a>
 </p>
 
 ## 👨‍💻 About Me
