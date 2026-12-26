@@ -1,57 +1,153 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:030714,100:0A1A45&height=180&text=Shaik%20Maimood&fontSize=48&fontColor=ffffff&fontAlignY=42&desc=AI%20Engineer&descSize=20&descAlignY=70" alt="Shaik Maimood, AI Engineer" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:030714,60:0A1A45,100:1D4ED8&height=220&section=header&text=Shaik%20Maimood&fontSize=56&fontColor=ffffff&desc=AI%20Engineer%20%7C%20Generative%20AI%20%7C%20RAG%20%7C%20Agentic%20AI%20%7C%20LLMs&descSize=20&descAlignY=72" alt="Shaik Maimood, AI Engineer" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mymudh-shaik-9b8726353">LinkedIn</a> ·
-  <a href="mailto:mymudhh@gmail.com">Email</a> ·
-  <a href="https://github.com/Mymudh">GitHub</a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=5EEAD4&center=true&vCenter=true&width=600&lines=Generative+AI+%26+LLM+Applications;RAG+Pipelines+%26+Agentic+Systems;LLM+Fine-Tuning+with+QLoRA" alt="Generative AI, RAG, agentic systems and LLM fine-tuning">
 </p>
 
-## About Me
+<p align="center">
+  <a href="https://www.linkedin.com/in/mymudh-shaik-9b8726353"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:mymudhh@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://github.com/Mymudh"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+</p>
 
-I’m an AI Engineer from Hyderabad who builds and deploys practical Generative AI applications, from RAG pipelines to multi-agent systems. Open to AI Engineer roles and ML/AI collaborations.
+## 👨‍💻 About Me
 
-## Featured Projects
+I’m an **AI Engineer** from Hyderabad who builds and deploys practical **Generative AI** applications, from RAG pipelines to multi-agent systems.
 
-| Project | Summary | Links |
-|:---|:---|:---|
-| **AgentDesk** | Multi-agent research platform with 6 LangGraph agents, an MCP server and human-in-the-loop. 97% Recall@4, 95% faithfulness. | [Demo](https://frontend-psi-three-35.vercel.app/) · [Code](https://github.com/Mymudh/agentdesk-multi-agent-research-platform) |
-| **Support LLM Fine-Tuning** | Qwen3-8B with QLoRA. Intent accuracy improved from 80.1% to 96.3% on 216 held-out tickets. | [Demo](https://customer-support-llm-finetuning-qlora-vercel-fronten-rjeqyjgh2.vercel.app/) · [Code](https://github.com/Mymudh/customer-support-llm-finetuning-qlora) |
-| **AI Coding Assistant** | Gemini, FastAPI and React, with real-time streaming, 3 prompt modes and automatic model fallback. | [Demo](https://ai-coding-agent-omega-six.vercel.app/) · [Code](https://github.com/Mymudh/agentic-software-development-assistant) |
-| **Document Intelligence** | RAG over PDFs using FAISS semantic search, with file and page citations. | [Demo](https://ai-document-chat-rag.vercel.app/) · [Code](https://github.com/Mymudh/enterprise-document-intelligence) |
+- 🔭 **Building:** LLM applications, RAG pipelines and agentic AI systems
+- 🌱 **Exploring:** Deep Learning, NLP, Computer Vision and LLM fine-tuning
+- 🎓 **Studying:** B.Tech in Electronics & Communication Engineering
+- 🤝 **Open to:** AI Engineer roles and ML/AI collaborations
 
-## Experience
+<div align="center">
 
-**AI/ML Intern**, Nexvia Technologies · Oct – Nov 2026
-- Real-time fraud detection (95%+ recall, under 100 ms) and autonomous driving perception (30+ FPS)
+| 🚀 15+ | 🎯 96.3% | 🔍 97% | ✅ 96% |
+|:---:|:---:|:---:|:---:|
+| Projects built | Intent accuracy<br><sub>Support LLM</sub> | Recall@4<br><sub>AgentDesk</sub> | Test coverage<br><sub>AgentDesk</sub> |
 
-**AI/ML Intern**, iHub-Data, IIIT Hyderabad · Sep – Nov 2026
-- LLM applications with LangChain and LangGraph, 90%+ SQL accuracy
+</div>
 
-**AI/ML Program Associate**, iHub-Data, IIIT Hyderabad · Feb – Aug 2026
-- 24-week program with 4 end-to-end AI projects
+<div align="center">
 
-## Technical Skills
+| 🧭 Planner | 🔎 Retriever | 💻 Coder | 🧐 Critic |
+|:---:|:---:|:---:|:---:|
+| Plans the task | Finds the context | Writes the code | Checks quality |
 
-| Domain | Tools and Technologies |
+<sub>🤖 The kind of AI agent teams I like to build</sub>
+
+</div>
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3 align="center">🧠 AgentDesk</h3>
+<p align="center"><i>A research team made of AI agents</i></p>
+<p align="center">
+<img src="https://img.shields.io/badge/Recall%404-97%25-7C3AED?style=for-the-badge" alt="97% Recall@4">
+<img src="https://img.shields.io/badge/Faithfulness-95%25-2563EB?style=for-the-badge" alt="95% faithfulness">
+</p>
+<p align="center">6 LangGraph agents · MCP server · human-in-the-loop</p>
+<p align="center"><a href="https://frontend-psi-three-35.vercel.app/"><b>▶ Live Demo</b></a> &nbsp;|&nbsp; <a href="https://github.com/Mymudh/agentdesk-multi-agent-research-platform"><b>💻 Code</b></a></p>
+</td>
+<td width="50%" valign="top">
+<h3 align="center">🎯 Support LLM Fine-Tuning</h3>
+<p align="center"><i>Teaching Qwen3-8B to understand support tickets</i></p>
+<p align="center">
+<img src="https://img.shields.io/badge/Before-80.1%25-6B7280?style=for-the-badge" alt="Before 80.1%">
+<img src="https://img.shields.io/badge/After-96.3%25-15803D?style=for-the-badge" alt="After 96.3%">
+</p>
+<p align="center">QLoRA · intent accuracy on 216 held-out tickets</p>
+<p align="center"><a href="https://customer-support-llm-finetuning-qlora-vercel-fronten-rjeqyjgh2.vercel.app/"><b>▶ Live Demo</b></a> &nbsp;|&nbsp; <a href="https://github.com/Mymudh/customer-support-llm-finetuning-qlora"><b>💻 Code</b></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3 align="center">⚡ AI Coding Assistant</h3>
+<p align="center"><i>A coding partner that answers as it thinks</i></p>
+<p align="center">
+<img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini">
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI">
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
+</p>
+<p align="center">Real-time streaming · 3 prompt modes · automatic model fallback</p>
+<p align="center"><a href="https://ai-coding-agent-omega-six.vercel.app/"><b>▶ Live Demo</b></a> &nbsp;|&nbsp; <a href="https://github.com/Mymudh/agentic-software-development-assistant"><b>💻 Code</b></a></p>
+</td>
+<td width="50%" valign="top">
+<h3 align="center">📚 Document Intelligence</h3>
+<p align="center"><i>Ask your PDFs, get answers with proof</i></p>
+<p align="center">
+<img src="https://img.shields.io/badge/RAG-6C5CE7?style=for-the-badge" alt="RAG">
+<img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge" alt="FAISS">
+</p>
+<p align="center">Semantic search · file and page citations</p>
+<p align="center"><a href="https://ai-document-chat-rag.vercel.app/"><b>▶ Live Demo</b></a> &nbsp;|&nbsp; <a href="https://github.com/Mymudh/enterprise-document-intelligence"><b>💻 Code</b></a></p>
+</td>
+</tr>
+</table>
+
+## 💼 Experience
+
+```text
+$ git log --career
+
+● Oct – Nov 2026   AI/ML Intern @ Nexvia Technologies
+│   + real-time fraud detection: 95%+ recall, under 100 ms
+│   + autonomous driving perception: 30+ FPS
+│
+● Sep – Nov 2026   AI/ML Intern @ iHub-Data, IIIT Hyderabad
+│   + LLM apps with LangChain and LangGraph
+│   + 90%+ SQL accuracy
+│
+● Feb – Aug 2026   AI/ML Program Associate @ iHub-Data, IIIT Hyderabad
+    + 24-week program
+    + 4 end-to-end AI projects
+```
+
+## 🧰 Technical Skills
+
+| Domain | Tools &amp; Technologies |
 |:---|:---|
-| **Languages** | Python, C++, SQL |
-| **Generative AI** | LangGraph, LangChain, LlamaIndex, MCP, AI Agents, Tool Calling, Prompt Engineering, Hugging Face, OpenAI, Google Gemini, Anthropic |
-| **RAG and Fine-Tuning** | RAG, Embeddings, FAISS, ChromaDB, PEFT, LoRA, QLoRA |
-| **ML and Vision** | PyTorch, TensorFlow, Keras, Scikit-learn, XGBoost, OpenCV, YOLO, MediaPipe, Dlib, NumPy, Pandas, Matplotlib, Seaborn |
-| **Backend and Data** | FastAPI, Django, Streamlit, Dash, REST API, Kafka, PostgreSQL, MySQL, Supabase |
-| **Cloud and MLOps** | AWS, Docker, Render, Vercel, n8n, MLflow, Weights & Biases, Langfuse, LangSmith |
-| **Tools** | Git, GitHub, GitHub Actions, Postman, Jupyter, Google Colab, VS Code, PyCharm, Anaconda |
+| **Programming<br>Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white) |
+| **Generative AI<br>&amp; Agents** | ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![LlamaIndex](https://img.shields.io/badge/LlamaIndex-7B61FF?style=flat-square) ![MCP](https://img.shields.io/badge/MCP-111827?style=flat-square) ![AI Agents](https://img.shields.io/badge/AI%20Agents-7C3AED?style=flat-square) ![Tool Calling](https://img.shields.io/badge/Tool%20Calling-2563EB?style=flat-square) ![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-9333EA?style=flat-square) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black) ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square) ![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![Anthropic](https://img.shields.io/badge/Anthropic-191919?style=flat-square&logo=anthropic&logoColor=white) |
+| **Retrieval &amp;<br>Fine-Tuning** | ![RAG](https://img.shields.io/badge/RAG-6C5CE7?style=flat-square) ![Embeddings](https://img.shields.io/badge/Embeddings-6366F1?style=flat-square) ![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat-square) ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6B35?style=flat-square) ![PEFT](https://img.shields.io/badge/PEFT-0891B2?style=flat-square) ![LoRA](https://img.shields.io/badge/LoRA-0F766E?style=flat-square) ![QLoRA](https://img.shields.io/badge/QLoRA-15803D?style=flat-square) |
+| **Machine Learning<br>&amp; Vision** | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-1D6FA5?style=flat-square) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![YOLO](https://img.shields.io/badge/YOLO-111F68?style=flat-square) ![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=mediapipe&logoColor=white) ![Dlib](https://img.shields.io/badge/Dlib-008000?style=flat-square) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square) ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square) |
+| **Backend &amp;<br>Databases** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![Dash](https://img.shields.io/badge/Dash-008DE4?style=flat-square&logo=plotly&logoColor=white) ![REST API](https://img.shields.io/badge/REST%20API-009688?style=flat-square) ![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) |
+| **Cloud &amp;<br>MLOps** | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Render](https://img.shields.io/badge/Render-000000?style=flat-square&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white) ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white) ![Weights & Biases](https://img.shields.io/badge/Weights%20%26%20Biases-B8860B?style=flat-square&logo=weightsandbiases&logoColor=white) ![Langfuse](https://img.shields.io/badge/Langfuse-0A0A0A?style=flat-square) ![LangSmith](https://img.shields.io/badge/LangSmith-1C3C3C?style=flat-square) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) ![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square) ![PyCharm](https://img.shields.io/badge/PyCharm-000000?style=flat-square&logo=pycharm&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-44A833?style=flat-square&logo=anaconda&logoColor=white) |
 
-## Education
+## 🎓 Education
 
-**B.Tech, Electronics and Communication Engineering**<br>
+**Bachelor of Technology, Electronics &amp; Communication Engineering**<br>
 St. Martin's Engineering College · 2024 – 2028 (expected)
 
-## Certifications
+## 📜 Certifications
 
-- [AI/ML Training, IIIT Hyderabad](https://drive.google.com/file/d/1pMYZOwH8XKyU6sN_xFD-9D4mpeJ7N5in/view?usp=sharing)
-- [Oracle Foundations Associate](https://drive.google.com/file/d/1s1V6XKRVNUE6jgs3xsnsocCbB8c22btO/view?usp=sharing)
-- [Introduction to Generative AI](https://drive.google.com/file/d/1iD38y3n3ZMMcSMHm1n3YI-2WRvcq1hkr/view?usp=sharing)
-- [Prime AI/ML](https://drive.google.com/file/d/1T63VjQoXEEg3Cr9LWyGOSNoApMMl8khF/view?usp=sharing)
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+<h3>🏛️ AI/ML Training</h3>
+<p><i>IIIT Hyderabad</i></p>
+<p><a href="https://drive.google.com/file/d/1pMYZOwH8XKyU6sN_xFD-9D4mpeJ7N5in/view?usp=sharing"><img src="https://img.shields.io/badge/View%20Certificate-1D4ED8?style=for-the-badge" alt="View AI/ML Training certificate"></a></p>
+</td>
+<td width="50%" align="center" valign="top">
+<h3>☁️ Oracle Foundations Associate</h3>
+<p><i>Certification</i></p>
+<p><a href="https://drive.google.com/file/d/1s1V6XKRVNUE6jgs3xsnsocCbB8c22btO/view?usp=sharing"><img src="https://img.shields.io/badge/View%20Certificate-1D4ED8?style=for-the-badge" alt="View Oracle Foundations Associate certificate"></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<h3>✨ Introduction to Generative AI</h3>
+<p><i>Certification</i></p>
+<p><a href="https://drive.google.com/file/d/1iD38y3n3ZMMcSMHm1n3YI-2WRvcq1hkr/view?usp=sharing"><img src="https://img.shields.io/badge/View%20Certificate-1D4ED8?style=for-the-badge" alt="View Introduction to Generative AI certificate"></a></p>
+</td>
+<td width="50%" align="center" valign="top">
+<h3>🤖 Prime AI/ML</h3>
+<p><i>Certification</i></p>
+<p><a href="https://drive.google.com/file/d/1T63VjQoXEEg3Cr9LWyGOSNoApMMl8khF/view?usp=sharing"><img src="https://img.shields.io/badge/View%20Certificate-1D4ED8?style=for-the-badge" alt="View Prime AI/ML certificate"></a></p>
+</td>
+</tr>
+</table>
