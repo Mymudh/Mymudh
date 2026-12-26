@@ -1,10 +1,12 @@
 
-<p align="center"><img src="https://github.com/user-attachments/assets/1f014b87-e1f2-4f48-bb07-2ec82cfcb0d0" width="100%" alt="Shaik Maimood, AI Engineer"></p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/1f014b87-e1f2-4f48-bb07-2ec82cfcb0d0" width="85%" alt="Shaik Maimood, AI Engineer">
+</p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mymudh-shaik-9b8726353"><img src="https://img.shields.io/badge/LinkedIn-1D4ED8?style=flat-square&labelColor=050B1A" alt="LinkedIn" height="24"></a>
-  <a href="mailto:mymudhh@gmail.com"><img src="https://img.shields.io/badge/Email-1E40AF?style=flat-square&labelColor=050B1A&logo=gmail&logoColor=60A5FA" alt="Email" height="24"></a>
-  <a href="https://github.com/Mymudh"><img src="https://img.shields.io/badge/GitHub-0F2A5F?style=flat-square&labelColor=050B1A&logo=github&logoColor=60A5FA" alt="GitHub" height="24"></a>
+  <a href="https://www.linkedin.com/in/mymudh-shaik-9b8726353"><img src="https://img.shields.io/badge/LinkedIn-1D4ED8?style=for-the-badge&labelColor=050B1A" alt="LinkedIn" height="36"></a>
+  <a href="mailto:mymudhh@gmail.com"><img src="https://img.shields.io/badge/Email-1E40AF?style=for-the-badge&labelColor=050B1A&logo=gmail&logoColor=60A5FA" alt="Email" height="36"></a>
+  <a href="https://github.com/Mymudh"><img src="https://img.shields.io/badge/GitHub-0F2A5F?style=for-the-badge&labelColor=050B1A&logo=github&logoColor=60A5FA" alt="GitHub" height="36"></a>
 </p>
 
 ## 👨‍💻 About Me
@@ -98,7 +100,7 @@
 
 ## 🧰 Technical Skills
 
-| Domain | Tools & Technologies |
+| Domain | Tools &amp; Technologies |
 |:---|:---|
 | <b>Generative AI<br>&amp; Agents</b> | <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white" alt="LangGraph" height="24"> <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" height="24"> <img src="https://img.shields.io/badge/LlamaIndex-7B61FF?style=flat-square" alt="LlamaIndex" height="24"> <img src="https://img.shields.io/badge/MCP-111827?style=flat-square" alt="MCP" height="24"> <img src="https://img.shields.io/badge/AI%20Agents-7C3AED?style=flat-square" alt="AI Agents" height="24"> <img src="https://img.shields.io/badge/Tool%20Calling-2563EB?style=flat-square" alt="Tool Calling" height="24"> <img src="https://img.shields.io/badge/Prompt%20Engineering-9333EA?style=flat-square" alt="Prompt Engineering" height="24"> <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" height="24"> <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square" alt="OpenAI" height="24"> <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Google Gemini" height="24"> <img src="https://img.shields.io/badge/Anthropic-191919?style=flat-square&logo=anthropic&logoColor=white" alt="Anthropic" height="24"> <img src="https://img.shields.io/badge/Multi--Agent%20Systems-7C3AED?style=flat-square" alt="Multi-Agent Systems" height="24"> <img src="https://img.shields.io/badge/Agentic%20RAG-6C5CE7?style=flat-square" alt="Agentic RAG" height="24"> <img src="https://img.shields.io/badge/AWS%20Bedrock-232F3E?style=flat-square" alt="AWS Bedrock" height="24"> |
 | <b>Programming<br>Languages</b> | <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" height="24"> <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" height="24"> <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL" height="24"> |
