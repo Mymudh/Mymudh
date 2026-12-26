@@ -14,15 +14,12 @@
 
 ## 👨‍💻 About Me
 
-```python
-class ShaikMaimood:
-    role      = "AI Engineer"
-    location  = "Hyderabad, India"
-    education = "B.Tech, Electronics & Communication Engineering"
-    building  = ["LLM applications", "RAG pipelines", "Agentic AI systems"]
-    exploring = ["Deep Learning", "NLP", "Computer Vision", "LLM fine-tuning"]
-    open_to   = ["AI Engineer roles", "ML/AI collaborations"]
-```
+I’m an **AI Engineer** from Hyderabad who builds and deploys practical **Generative AI** applications, from RAG pipelines to multi-agent systems.
+
+- 🔭 **Building:** LLM applications, RAG pipelines and agentic AI systems
+- 🌱 **Exploring:** Deep Learning, NLP, Computer Vision and LLM fine-tuning
+- 🎓 **Studying:** B.Tech in Electronics & Communication Engineering
+- 🤝 **Open to:** AI Engineer roles and ML/AI collaborations
 
 <div align="center">
 
