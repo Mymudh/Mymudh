@@ -132,11 +132,11 @@
 
 <table width="100%">
 <tr>
-<td width="50%" align="center"><sub>🏛️ <b>AI/ML Training</b><br>IIIT Hyderabad</sub><br><a href="https://drive.google.com/file/d/1pMYZOwH8XKyU6sN_xFD-9D4mpeJ7N5in/view?usp=sharing"><img src="https://img.shields.io/badge/View-1D4ED8?style=flat-square" alt="View"></a></td>
-<td width="50%" align="center"><sub>☁️ <b>Oracle Foundations Associate</b><br>Oracle University</sub><br><a href="https://drive.google.com/file/d/1s1V6XKRVNUE6jgs3xsnsocCbB8c22btO/view?usp=sharing"><img src="https://img.shields.io/badge/View-1D4ED8?style=flat-square" alt="View"></a></td>
+<td width="500" align="center"><sub>🏛️ <b>AI/ML Training</b> · IIIT Hyderabad</sub> &nbsp; <a href="https://drive.google.com/file/d/1pMYZOwH8XKyU6sN_xFD-9D4mpeJ7N5in/view?usp=sharing"><img src="https://img.shields.io/badge/View-1D4ED8?style=flat-square" alt="View"></a></td>
+<td width="500" align="center"><sub>☁️ <b>Oracle Foundations Associate</b> · Oracle University</sub> &nbsp; <a href="https://drive.google.com/file/d/1s1V6XKRVNUE6jgs3xsnsocCbB8c22btO/view?usp=sharing"><img src="https://img.shields.io/badge/View-1D4ED8?style=flat-square" alt="View"></a></td>
 </tr>
 <tr>
-<td width="50%" align="center"><sub>✨ <b>Introduction to Generative AI</b><br>Simplilearn</sub><br><a href="https://drive.google.com/file/d/1iD38y3n3ZMMcSMHm1n3YI-2WRvcq1hkr/view?usp=sharing"><img src="https://img.shields.io/badge/View-1D4ED8?style=flat-square" alt="View"></a></td>
-<td width="50%" align="center"><sub>🤖 <b>Prime AI/ML Batch</b><br>Apna College</sub><br><a href="https://drive.google.com/file/d/1T63VjQoXEEg3Cr9LWyGOSNoApMMl8khF/view?usp=sharing"><img src="https://img.shields.io/badge/View-1D4ED8?style=flat-square" alt="View"></a></td>
+<td width="500" align="center"><sub>✨ <b>Introduction to Generative AI</b> · Simplilearn</sub> &nbsp; <a href="https://drive.google.com/file/d/1iD38y3n3ZMMcSMHm1n3YI-2WRvcq1hkr/view?usp=sharing"><img src="https://img.shields.io/badge/View-1D4ED8?style=flat-square" alt="View"></a></td>
+<td width="500" align="center"><sub>🤖 <b>Prime AI/ML Batch</b> · Apna College</sub> &nbsp; <a href="https://drive.google.com/file/d/1T63VjQoXEEg3Cr9LWyGOSNoApMMl8khF/view?usp=sharing"><img src="https://img.shields.io/badge/View-1D4ED8?style=flat-square" alt="View"></a></td>
 </tr>
 </table>
