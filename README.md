@@ -1,9 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,35:2563EB,70:7C3AED,100:DB2777&height=210&section=header&text=Shaik%20Maimood&fontSize=48&fontColor=ffffff&animation=twinkling&fontAlignY=34&desc=%E2%9A%A1%20Agentic%20AI%20Engineer%20%E2%9A%A1&descSize=20&descAlignY=56" alt="Shaik Maimood, Agentic AI Engineer" width="100%">
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=900&color=38BDF8&center=true&vCenter=true&width=700&height=50&lines=%F0%9F%A7%A0+Plan++%E2%86%92++%F0%9F%94%8E+Retrieve++%E2%86%92++%E2%9A%A1+Act++%E2%86%92++%E2%9C%85+Verify;%F0%9F%A4%96+Multi-agent+systems+with+LangGraph+%2B+MCP;%F0%9F%93%9A+RAG+pipelines++%E2%80%A2++%F0%9F%8E%AF+QLoRA+fine-tuning" alt="Plan, retrieve, act, verify">
+  <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0F172A,30:6D28D9,65:DB2777,100:F59E0B&height=190&text=SHAIK%20MAIMOOD&fontSize=46&fontColor=ffffff&animation=scaleIn&fontAlignY=42&desc=%E2%9A%A1%20AGENTIC%20AI%20ENGINEER%20%20%E2%80%A2%20%20Plan%20%E2%86%92%20Retrieve%20%E2%86%92%20Act%20%E2%86%92%20Verify%20%E2%9A%A1&descSize=16&descAlignY=68" alt="Shaik Maimood, Agentic AI Engineer" width="100%">
 </p>
 
 <p align="center">
@@ -139,7 +135,3 @@
 <td width="500" align="center">🤖 <b>Prime AI/ML Batch</b><br>Apna College &nbsp; <a href="https://drive.google.com/file/d/1T63VjQoXEEg3Cr9LWyGOSNoApMMl8khF/view?usp=sharing"><img src="https://img.shields.io/badge/View-1D4ED8?style=flat-square" alt="View" height="22"></a></td>
 </tr>
 </table>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,35:2563EB,70:7C3AED,100:DB2777&height=100&section=footer" alt="" width="100%">
-</p>
