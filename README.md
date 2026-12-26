@@ -21,12 +21,14 @@
 
 ## 👨‍💻 About Me
 
-- 🤖 **AI Engineer** from Hyderabad, specializing in **Generative AI, RAG and agentic systems**
-- 🛠️ Building multi-agent workflows with **LangGraph, MCP and FastAPI**
-- 🎯 Fine-tuning LLMs with **QLoRA**, reaching **96.3% intent accuracy**
-- 🌱 Exploring **Deep Learning, NLP and Computer Vision**
-- 🎓 B.Tech in **Electronics & Communication Engineering** (2024 – 2028)
-- 🤝 Open to **AI Engineer roles** and ML/AI collaborations
+| | |
+|:--|:--|
+| <img src="https://img.shields.io/badge/WHO-7C3AED?style=for-the-badge" alt="WHO"> | **AI Engineer** from Hyderabad, specializing in **Generative AI, RAG and agentic systems** |
+| <img src="https://img.shields.io/badge/BUILD-2563EB?style=for-the-badge" alt="BUILD"> | Multi-agent workflows with **LangGraph, MCP and FastAPI** |
+| <img src="https://img.shields.io/badge/TUNE-DB2777?style=for-the-badge" alt="TUNE"> | Fine-tuning LLMs with **QLoRA**, reaching **96.3% intent accuracy** |
+| <img src="https://img.shields.io/badge/EXPLORE-0891B2?style=for-the-badge" alt="EXPLORE"> | **Deep Learning, NLP and Computer Vision** |
+| <img src="https://img.shields.io/badge/STUDY-D97706?style=for-the-badge" alt="STUDY"> | B.Tech in **Electronics & Communication Engineering** (2024 – 2028) |
+| <img src="https://img.shields.io/badge/OPEN%20TO-15803D?style=for-the-badge" alt="OPEN TO"> | **AI Engineer roles** and ML/AI collaborations |
 
 ## 🚀 Featured Projects
 
@@ -80,17 +82,32 @@
 
 ## 💼 Experience
 
-**🔹 AI/ML Intern · Nexvia Technologies** &nbsp; `Oct – Nov 2026`
-- Real-time fraud detection: **95%+ recall**, **under 100 ms** latency
-- Autonomous driving perception: **40% lower latency**, **30+ FPS**
+### 🟣 AI/ML Intern · Nexvia Technologies
 
-**🔹 AI/ML Intern · iHub-Data, IIIT Hyderabad** &nbsp; `Sep – Nov 2026`
-- Shipped **3 live AI apps** with LangChain, LangGraph and FastAPI
-- Achieved **90%+ SQL accuracy** across 50+ benchmark queries
+<img src="https://img.shields.io/badge/OCT%20%E2%80%93%20NOV%202026-7C3AED?style=for-the-badge" alt="OCT – NOV 2026">
 
-**🔹 AI/ML Program Associate · iHub-Data, IIIT Hyderabad** &nbsp; `Feb – Aug 2026`
-- Completed a **24-week** program with **4 end-to-end AI projects**
-- Built face recognition (**95%+ accuracy**) and pose-based rep counting (**90%+**)
+<img src="https://img.shields.io/badge/Fraud%20Recall-95%25%2B-7C3AED?style=flat-square&labelColor=0d1117" alt="Fraud Recall 95%+"> <img src="https://img.shields.io/badge/Latency-%3C100%20ms-7C3AED?style=flat-square&labelColor=0d1117" alt="Latency <100 ms"> <img src="https://img.shields.io/badge/Perception-30%2B%20FPS-7C3AED?style=flat-square&labelColor=0d1117" alt="Perception 30+ FPS">
+
+- Built **real-time fraud detection** with XGBoost, Kafka and FastAPI
+- Optimized **autonomous driving perception**, cutting latency by **40%**
+
+### 🔵 AI/ML Intern · iHub-Data, IIIT Hyderabad
+
+<img src="https://img.shields.io/badge/SEP%20%E2%80%93%20NOV%202026-2563EB?style=for-the-badge" alt="SEP – NOV 2026">
+
+<img src="https://img.shields.io/badge/Live%20Apps-3-2563EB?style=flat-square&labelColor=0d1117" alt="Live Apps 3"> <img src="https://img.shields.io/badge/SQL%20Accuracy-90%25%2B-2563EB?style=flat-square&labelColor=0d1117" alt="SQL Accuracy 90%+"> <img src="https://img.shields.io/badge/Response-2.5%20s-2563EB?style=flat-square&labelColor=0d1117" alt="Response 2.5 s">
+
+- Developed **LLM applications** with LangChain and LangGraph
+- Deployed them on **Vercel and Render** with live demos
+
+### 🟢 AI/ML Program Associate · iHub-Data, IIIT Hyderabad
+
+<img src="https://img.shields.io/badge/FEB%20%E2%80%93%20AUG%202026-15803D?style=for-the-badge" alt="FEB – AUG 2026">
+
+<img src="https://img.shields.io/badge/Program-24%20weeks-15803D?style=flat-square&labelColor=0d1117" alt="Program 24 weeks"> <img src="https://img.shields.io/badge/Projects-4-15803D?style=flat-square&labelColor=0d1117" alt="Projects 4"> <img src="https://img.shields.io/badge/Face%20Recognition-95%25%2B-15803D?style=flat-square&labelColor=0d1117" alt="Face Recognition 95%+">
+
+- Delivered **end-to-end AI projects** with PyTorch, OpenCV and Streamlit
+- Built an **AI gym coach** with **90%+** rep-counting accuracy
 
 ## 🧰 Technical Skills
 
