@@ -68,8 +68,8 @@
 
 [AI/ML Training, IIIT Hyderabad](https://drive.google.com/file/d/1pMYZOwH8XKyU6sN_xFD-9D4mpeJ7N5in/view?usp=sharing) · [Oracle Foundations Associate](https://drive.google.com/file/d/1s1V6XKRVNUE6jgs3xsnsocCbB8c22btO/view?usp=sharing) · [Intro to Generative AI](https://drive.google.com/file/d/1iD38y3n3ZMMcSMHm1n3YI-2WRvcq1hkr/view?usp=sharing) · [Prime AI/ML](https://drive.google.com/file/d/1T63VjQoXEEg3Cr9LWyGOSNoApMMl8khF/view?usp=sharing)
 
-## 📊 GitHub Activity
+## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mymudh&bg_color=0d1117&color=c9d1d9&line=6c5ce7&point=5eead4&area=true&hide_border=true" alt="GitHub contribution activity graph" width="100%">
+  <img src="https://streak-stats.demolab.com?user=Mymudh&theme=tokyonight&hide_border=true" alt="GitHub streak statistics">
 </p>
