@@ -14,30 +14,11 @@
 
 ## 👨‍💻 About Me
 
-<p align="center"><sub><b>Agentic AI Engineer from Hyderabad, turning LLMs into reliable, working products.</b></sub></p>
-
-<table>
-<tr>
-<td width="500" valign="top">
-<img src="https://img.shields.io/badge/%F0%9F%A4%96%20WHAT%20I%20BUILD-7C3AED?style=for-the-badge" alt="🤖 WHAT I BUILD"><br><br>
-<sub>▸ Multi-agent systems with LangGraph and MCP<br>▸ RAG pipelines with cited, grounded answers</sub>
-</td>
-<td width="500" valign="top">
-<img src="https://img.shields.io/badge/%E2%9A%99%EF%B8%8F%20HOW%20I%20SHIP-2563EB?style=for-the-badge" alt="⚙️ HOW I SHIP"><br><br>
-<sub>▸ FastAPI backends and Dockerized services<br>▸ Live demos on Vercel and Render</sub>
-</td>
-</tr>
-<tr>
-<td width="500" valign="top">
-<img src="https://img.shields.io/badge/%F0%9F%8E%AF%20PROVEN%20RESULTS-0F766E?style=for-the-badge" alt="🎯 PROVEN RESULTS"><br><br>
-<sub>▸ 96.3% intent accuracy after QLoRA fine-tuning<br>▸ 97% Recall@4 on the AgentDesk platform</sub>
-</td>
-<td width="500" valign="top">
-<img src="https://img.shields.io/badge/%F0%9F%9A%80%20WHAT%E2%80%99S%20NEXT-BE185D?style=for-the-badge" alt="🚀 WHAT’S NEXT"><br><br>
-<sub>▸ Going deeper in Deep Learning, NLP and Vision<br>▸ Open to AI Engineer roles and collaborations</sub>
-</td>
-</tr>
-</table>
+<img src="https://img.shields.io/badge/PROFILE-7C3AED?style=flat-square" alt="PROFILE"> <sub>Agentic AI Engineer building reliable, production-minded LLM applications</sub><br>
+<img src="https://img.shields.io/badge/EXPERTISE-2563EB?style=flat-square" alt="EXPERTISE"> <sub>Multi-agent orchestration, RAG, LLM fine-tuning and evaluation</sub><br>
+<img src="https://img.shields.io/badge/DELIVERY-0891B2?style=flat-square" alt="DELIVERY"> <sub>FastAPI services, Docker and deployed applications with live demos</sub><br>
+<img src="https://img.shields.io/badge/IMPACT-15803D?style=flat-square" alt="IMPACT"> <sub>96.3% intent accuracy and 97% Recall@4 across flagship projects</sub><br>
+<img src="https://img.shields.io/badge/GOAL-BE185D?style=flat-square" alt="GOAL"> <sub>Seeking an AI Engineer role to build scalable, trustworthy AI</sub><br>
 
 ## 🚀 Featured Projects
 
