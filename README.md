@@ -1,16 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,35:2563EB,70:7C3AED,100:DB2777&height=210&section=header&text=Shaik%20Maimood&fontSize=48&fontColor=ffffff&animation=twinkling&fontAlignY=34&desc=%E2%9A%A1%20Agentic%20AI%20Engineer%20%E2%9A%A1&descSize=20&descAlignY=56" alt="Shaik Maimood, Agentic AI Engineer" width="100%">
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/%F0%9F%A4%96%20AI%20AGENTS-7C3AED?style=for-the-badge" alt="🤖 AI AGENTS">
-  <img src="https://img.shields.io/badge/%F0%9F%94%8E%20RAG-2563EB?style=for-the-badge" alt="🔎 RAG">
-  <img src="https://img.shields.io/badge/%F0%9F%A7%A0%20LLMs-0891B2?style=for-the-badge" alt="🧠 LLMs">
-  <img src="https://img.shields.io/badge/%F0%9F%8E%AF%20FINE-TUNING-DB2777?style=for-the-badge" alt="🎯 FINE-TUNING">
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=900&color=38BDF8&center=true&vCenter=true&width=700&height=50&lines=%F0%9F%A7%A0+Plan++%E2%86%92++%F0%9F%94%8E+Retrieve++%E2%86%92++%E2%9A%A1+Act++%E2%86%92++%E2%9C%85+Verify;%F0%9F%A4%96+Building+multi-agent+systems+with+LangGraph+%2B+MCP;%F0%9F%93%9A+Grounding+LLMs+with+RAG;%F0%9F%8E%AF+Fine-tuning+Qwen3-8B+with+QLoRA" alt="Plan, retrieve, act, verify: multi-agent systems, RAG and LLM fine-tuning">
+  <img src="./header.gif" alt="Shaik Maimood, Agentic AI Engineer: Plan, Retrieve, Act, Verify" width="100%">
 </p>
 
 <p align="center">
