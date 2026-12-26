@@ -2,38 +2,8 @@
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:030714,60:0A1A45,100:1D4ED8&height=140&section=header&text=Shaik%20Maimood&fontSize=36&fontColor=ffffff&desc=AI%20Engineer%20%7C%20Generative%20AI%20%7C%20RAG%20%7C%20AI%20Agents%20%7C%20LLMs&descSize=14&descAlignY=75&fontAlignY=42" alt="Shaik Maimood, AI Engineer" width="100%">
 </p>
 
-<div align="center">
-
-<sub><b>⚙️ MY AGENTIC WORKFLOW</b> · plan → retrieve → build → verify</sub>
-
-```mermaid
-flowchart LR
-    U(["💬 Query"]) --> P["🧭 Planner"]
-    P --> H{"🙋 Human<br/>review"}
-    H -->|approved| R["🔎 Retriever"]
-    R --> C["💻 Coder"]
-    C --> Q["🧐 Critic"]
-    Q -.->|revise| C
-    Q -->|passed| O(["✅ Answer"])
-
-    classDef io fill:#0d1117,stroke:#5eead4,stroke-width:2px,color:#ffffff
-    classDef plan fill:#7c3aed,stroke:#c4b5fd,color:#ffffff
-    classDef human fill:#b45309,stroke:#fcd34d,color:#ffffff
-    classDef find fill:#2563eb,stroke:#93c5fd,color:#ffffff
-    classDef code fill:#0e7490,stroke:#67e8f9,color:#ffffff
-    classDef check fill:#15803d,stroke:#86efac,color:#ffffff
-    class U,O io
-    class P plan
-    class H human
-    class R find
-    class C code
-    class Q check
-```
-
-</div>
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=5EEAD4&center=true&vCenter=true&width=600&lines=Generative+AI+%26+LLM+Applications;RAG+Pipelines+%26+Agentic+Systems;LLM+Fine-Tuning+with+QLoRA" alt="Generative AI, RAG, agentic systems and LLM fine-tuning">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2200&pause=1200&color=38BDF8&background=050B1A00&center=false&vCenter=false&multiline=true&repeat=true&width=460&height=130&lines=%3E+initializing+shaik.ai+...;%3E+loading%3A+LLMs+%7C+RAG+%7C+AI+Agents;%3E+fine-tuning%3A+Qwen3-8B+with+QLoRA;%3E+status%3A+open+to+AI+Engineer+roles+%E2%9C%94" alt="AI Engineer building LLMs, RAG and AI agents, fine-tuning with QLoRA, open to AI Engineer roles">
 </p>
 
 <p align="center">
