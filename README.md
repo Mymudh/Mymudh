@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Shaik Maimood, AI Engineer" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:302b63,100:6c5ce7&height=220&section=header&text=Shaik%20Maimood&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20Engineer&descSize=20&descAlignY=56" alt="Shaik Maimood, AI Engineer" width="100%">
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=5EEAD4&center=true&vCenter=true&width=600&lines=Generative+AI+%26+LLM+Applications;RAG+Pipelines+%26+Agentic+Systems;LLM+Fine-Tuning+with+QLoRA" alt="Generative AI, RAG, agentic systems and LLM fine-tuning">
 </p>
 
 <p align="center">
