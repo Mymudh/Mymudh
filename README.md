@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./robot-banner.gif" alt="Shaik Maimood, AI Engineer" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:000000,60:0b1f4d,100:2563eb&height=200&text=%F0%9F%A4%96%20Shaik%20Maimood&fontSize=48&fontColor=ffffff&animation=twinkling&fontAlignY=42&desc=AI%20Engineer%20%7C%20Generative%20AI%20%7C%20Agentic%20Systems&descSize=18&descAlignY=68" alt="Shaik Maimood, AI Engineer" width="100%">
 </p>
 
 <p align="center">
@@ -26,6 +26,16 @@ I’m an **AI Engineer** from Hyderabad who builds and deploys practical **Gener
 | 🚀 15+ | 🎯 96.3% | 🔍 97% | ✅ 96% |
 |:---:|:---:|:---:|:---:|
 | Projects built | Intent accuracy<br><sub>Support LLM</sub> | Recall@4<br><sub>AgentDesk</sub> | Test coverage<br><sub>AgentDesk</sub> |
+
+</div>
+
+<div align="center">
+
+| 🧭 Planner | 🔎 Retriever | 💻 Coder | 🧐 Critic |
+|:---:|:---:|:---:|:---:|
+| Plans the task | Finds the context | Writes the code | Checks quality |
+
+<sub>🤖 The kind of AI agent teams I like to build</sub>
 
 </div>
 
