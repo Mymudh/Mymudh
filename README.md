@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.gif" alt="Shaik Maimood, AI Engineer" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:2563eb,50:7c3aed,100:db2777&height=200&text=Shaik%20Maimood&fontSize=52&fontColor=ffffff&animation=twinkling&fontAlignY=42&desc=AI%20Engineer%20%7C%20Generative%20AI%20%7C%20Agentic%20Systems&descSize=18&descAlignY=68" alt="Shaik Maimood, AI Engineer" width="100%">
 </p>
 
 <p align="center">
@@ -14,12 +14,23 @@
 
 ## 👨‍💻 About Me
 
-🔭 Building **LLM applications, RAG pipelines and agentic AI systems**<br>
-🌱 Exploring **Deep Learning, NLP, Computer Vision and LLM fine-tuning**<br>
-🏆 **96.3%** intent accuracy and **97%** Recall@4 across my recent projects<br>
-👯 Open to **AI Engineer roles** and ML/AI collaborations<br>
-💬 Ask me about **Python, Machine Learning and Generative AI**<br>
-🎓 B.Tech in Electronics & Communication Engineering
+```python
+class ShaikMaimood:
+    role      = "AI Engineer"
+    location  = "Hyderabad, India"
+    education = "B.Tech, Electronics & Communication Engineering"
+    building  = ["LLM applications", "RAG pipelines", "Agentic AI systems"]
+    exploring = ["Deep Learning", "NLP", "Computer Vision", "LLM fine-tuning"]
+    open_to   = ["AI Engineer roles", "ML/AI collaborations"]
+```
+
+<div align="center">
+
+| 🚀 15+ | 🎯 96.3% | 🔍 97% | ✅ 96% |
+|:---:|:---:|:---:|:---:|
+| Projects built | Intent accuracy<br><sub>Support LLM</sub> | Recall@4<br><sub>AgentDesk</sub> | Test coverage<br><sub>AgentDesk</sub> |
+
+</div>
 
 ## 🚀 Featured Projects
 
