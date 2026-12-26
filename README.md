@@ -15,98 +15,82 @@
 
 ## 🚀 About Me
 
-B.Tech in Electronics & Communication Engineering, focused on Machine Learning and Generative AI.
+AI Engineer specializing in **Generative AI, RAG and agentic systems**, with hands-on experience building and deploying LLM applications.
 
-- 💼 **Experience:** AI/ML Training & Internship at iHub-Data, IIIT Hyderabad
-- 🔭 **Building:** Machine Learning and Generative AI applications
-- 🌱 **Exploring:** Deep Learning, NLP, Computer Vision and LLMs
-- 🤝 **Open to:** Collaboration on AI/ML projects
-- 💬 **Ask me about:** Python, Machine Learning and Generative AI
+- 🎓 **B.Tech, Electronics & Communication Engineering**, St. Martin’s Engineering College, Hyderabad (2024–2028, expected)
+- 🧪 **15+ projects** across LLMs, machine learning and computer vision
+- 📍 Hyderabad, India
+- 🎯 **Seeking:** AI Engineer roles building reliable, scalable AI solutions
 
-## 🎯 Core Expertise
+| 96.3% | 97% | 95% |
+|:---:|:---:|:---:|
+| Intent accuracy<br><sub>QLoRA support model</sub> | Recall@4<br><sub>AgentDesk</sub> | Faithfulness<br><sub>AgentDesk</sub> |
 
-| Area | Focus |
-|---|---|
-| **AI/ML Engineering** | Machine Learning, Deep Learning, NLP, Computer Vision |
-| **Generative AI** | LLMs, RAG, AI Agents, Agentic AI, Fine-Tuning |
-| **Backend & Deployment** | FastAPI, Django, REST APIs, Docker, AWS |
+## 🌟 Featured Projects
 
-## ⚙️ How I Approach AI Projects
+### 🤖 AgentDesk: Multi-Agent AI Research Platform
+Six-agent LangGraph system with an MCP server, human-in-the-loop plan review and a Critic loop. Delivers cited reports with 96% test coverage and 80% lower research-step latency.
 
-```mermaid
-flowchart LR
-    A[Problem] --> B[Data] --> C[Model / RAG] --> D[Evaluate] --> E[API] --> F[Deploy]
-    D -. improve .-> C
-```
+`LangGraph · MCP · Gemini · ChromaDB · FastAPI · React`
 
-## 🗺️ Current Focus
+[**Live Demo**](https://frontend-psi-three-35.vercel.app/) · [**Source Code**](https://github.com/Mymudh/agentdesk-multi-agent-research-platform)
 
-- **LLM applications:** retrieval quality, grounding and evaluation
-- **Agentic AI:** tool calling and multi-step workflows
-- **Model adaptation:** LoRA and QLoRA fine-tuning
-- **Production:** FastAPI, Docker, MLflow and CI/CD
+### 🧠 Customer Support LLM Fine-Tuning
+Qwen3-8B for 27-class intent classification, priority scoring and reply drafting. On 216 held-out tickets, intent accuracy rose from 80.1% to 96.3% and placeholder fidelity from 60.2% to 85.2%.
+
+`QLoRA · PEFT · Hugging Face · FastAPI · Docker`
+
+[**Live Demo**](https://customer-support-llm-finetuning-qlora-vercel-fronten-rjeqyjgh2.vercel.app/) · [**Source Code**](https://github.com/Mymudh/customer-support-llm-finetuning-qlora)
+
+### 💻 AI Coding Assistant
+Code generation, analysis and debugging through three prompt modes, with streamed responses and automatic model fallback.
+
+`Python · Gemini API · FastAPI · React`
+
+[**Live Demo**](https://ai-coding-agent-omega-six.vercel.app/) · [**Source Code**](https://github.com/Mymudh/agentic-software-development-assistant)
+
+### 📄 Enterprise Document Intelligence
+Question answering over PDFs with file and page citations, semantic search and document summarization.
+
+`RAG · FAISS · Gemini · FastAPI · React`
+
+[**Live Demo**](https://ai-document-chat-rag.vercel.app/) · [**Source Code**](https://github.com/Mymudh/enterprise-document-intelligence)
+
+## 💼 Experience
+
+**AI/ML Intern · Nexvia Technologies** (Oct – Nov 2026)
+- Built a real-time fraud detection platform (XGBoost, PyTorch Geometric, Kafka, FastAPI) with 95%+ recall and sub-100 ms latency.
+- Built an autonomous driving perception stack (YOLO, ByteTrack, MiDaS, CARLA), cutting latency by 40% to reach 30+ FPS.
+- Developed a bounded dual-stream RAG pipeline with parallel retrieval.
+
+**AI/ML Intern · IIIT Hyderabad, iHub-Data** (Sep – Nov 2026)
+- Built LLM applications with LangChain and LangGraph and deployed 3 AI projects.
+- Benchmarked 50+ queries: 90%+ SQL accuracy, 2.5 s average response time.
+
+**AI/ML Program Associate · IIIT Hyderabad, iHub-Data** (Feb – Aug 2026)
+- Completed a 24-week in-person AI/ML program and delivered 4 end-to-end projects.
+- AI Attendance System (95%+ accuracy), AI Gym Coach (90%+ rep counting), Resume ATS Analyzer (85% match accuracy) and Neural Style Transfer.
 
 ## 🧰 Tech Stack
 
-**Languages**
+| Area | Tools |
+|---|---|
+| **Agentic AI** | AI Agents, Multi-Agent Systems, LangGraph, LangChain, MCP, Tool Calling |
+| **Generative AI & NLP** | LLMs, Prompt Engineering, Gemini API, OpenAI API, Hugging Face |
+| **RAG & Search** | Agentic RAG, Embeddings, FAISS, ChromaDB, Semantic Search |
+| **Fine-Tuning & Evaluation** | PEFT, LoRA, QLoRA, Transfer Learning, LLM-as-a-Judge |
+| **ML & Vision** | PyTorch, scikit-learn, XGBoost, CNN, OpenCV, YOLO, MediaPipe |
+| **Programming** | Python, C++, SQL |
+| **Backend & Deployment** | FastAPI, REST APIs, Docker, n8n, Vercel, Render |
+| **Cloud & MLOps** | AWS (EC2, S3, Bedrock), MLflow, Weights & Biases, Langfuse, LangSmith |
+| **Data & Tools** | PostgreSQL, MySQL, Kafka, NumPy, Pandas, Matplotlib, Streamlit, Git, Colab |
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
+## 📜 Certifications
 
-**Machine Learning & Data**
-
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![Dlib](https://img.shields.io/badge/Dlib-008000?style=flat-square)
-
-**Generative AI & LLMs**
-
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square)
-![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-![Anthropic](https://img.shields.io/badge/Anthropic-191919?style=flat-square)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![LlamaIndex](https://img.shields.io/badge/LlamaIndex-7B61FF?style=flat-square)
-![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat-square)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6B35?style=flat-square)
-
-`RAG` `Embeddings` `AI Agents` `Tool Calling` `Prompt Engineering` `Fine-Tuning` `PEFT` `LoRA` `QLoRA`
-
-**Backend & Applications**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Dash](https://img.shields.io/badge/Dash-008DE4?style=flat-square&logo=plotly&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-
-**Databases**
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-
-**MLOps, Cloud & Tools**
-
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![Colab](https://img.shields.io/badge/Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=black)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square)
-![PyCharm](https://img.shields.io/badge/PyCharm-000000?style=flat-square&logo=pycharm&logoColor=white)
-![Anaconda](https://img.shields.io/badge/Anaconda-44A833?style=flat-square&logo=anaconda&logoColor=white)
+- [AI/ML Training Program · IIIT Hyderabad, iHub-Data](https://drive.google.com/file/d/1pMYZOwH8XKyU6sN_xFD-9D4mpeJ7N5in/view?usp=sharing) (2026)
+- [Oracle Certified Foundations Associate · Oracle University](https://drive.google.com/file/d/1s1V6XKRVNUE6jgs3xsnsocCbB8c22btO/view?usp=sharing) (2026)
+- [Introduction to Generative AI · Simplilearn](https://drive.google.com/file/d/1iD38y3n3ZMMcSMHm1n3YI-2WRvcq1hkr/view?usp=sharing) (2026)
+- [Prime AI/ML Batch · Apna College](https://drive.google.com/file/d/1T63VjQoXEEg3Cr9LWyGOSNoApMMl8khF/view?usp=sharing) (2026)
 
 ## 📊 GitHub Activity
 
