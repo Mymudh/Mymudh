@@ -41,18 +41,71 @@ I’m an **AI Engineer** from Hyderabad who builds and deploys practical **Gener
 
 ## 🚀 Featured Projects
 
-| Project | Highlights | Links |
-|---|---|---|
-| **AgentDesk**<br>Multi-agent research platform | 6 LangGraph agents, MCP server, human-in-the-loop<br>97% Recall@4 · 95% faithfulness | [Demo](https://frontend-psi-three-35.vercel.app/) · [Code](https://github.com/Mymudh/agentdesk-multi-agent-research-platform) |
-| **Support LLM Fine-Tuning**<br>Qwen3-8B + QLoRA | Intent accuracy 80.1% → 96.3%<br>on 216 held-out tickets | [Demo](https://customer-support-llm-finetuning-qlora-vercel-fronten-rjeqyjgh2.vercel.app/) · [Code](https://github.com/Mymudh/customer-support-llm-finetuning-qlora) |
-| **AI Coding Assistant**<br>Gemini + FastAPI + React | Real-time streaming, 3 prompt modes,<br>automatic model fallback | [Demo](https://ai-coding-agent-omega-six.vercel.app/) · [Code](https://github.com/Mymudh/agentic-software-development-assistant) |
-| **Document Intelligence**<br>RAG over PDFs | FAISS semantic search with<br>file and page citations | [Demo](https://ai-document-chat-rag.vercel.app/) · [Code](https://github.com/Mymudh/enterprise-document-intelligence) |
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3 align="center">🧠 AgentDesk</h3>
+<p align="center"><i>A research team made of AI agents</i></p>
+<p align="center">
+<img src="https://img.shields.io/badge/Recall%404-97%25-7C3AED?style=for-the-badge" alt="97% Recall@4">
+<img src="https://img.shields.io/badge/Faithfulness-95%25-2563EB?style=for-the-badge" alt="95% faithfulness">
+</p>
+<p align="center">6 LangGraph agents · MCP server · human-in-the-loop</p>
+<p align="center"><a href="https://frontend-psi-three-35.vercel.app/"><b>▶ Live Demo</b></a> &nbsp;|&nbsp; <a href="https://github.com/Mymudh/agentdesk-multi-agent-research-platform"><b>💻 Code</b></a></p>
+</td>
+<td width="50%" valign="top">
+<h3 align="center">🎯 Support LLM Fine-Tuning</h3>
+<p align="center"><i>Teaching Qwen3-8B to understand support tickets</i></p>
+<p align="center">
+<img src="https://img.shields.io/badge/Before-80.1%25-6B7280?style=for-the-badge" alt="Before 80.1%">
+<img src="https://img.shields.io/badge/After-96.3%25-15803D?style=for-the-badge" alt="After 96.3%">
+</p>
+<p align="center">QLoRA · intent accuracy on 216 held-out tickets</p>
+<p align="center"><a href="https://customer-support-llm-finetuning-qlora-vercel-fronten-rjeqyjgh2.vercel.app/"><b>▶ Live Demo</b></a> &nbsp;|&nbsp; <a href="https://github.com/Mymudh/customer-support-llm-finetuning-qlora"><b>💻 Code</b></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3 align="center">⚡ AI Coding Assistant</h3>
+<p align="center"><i>A coding partner that answers as it thinks</i></p>
+<p align="center">
+<img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini">
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI">
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
+</p>
+<p align="center">Real-time streaming · 3 prompt modes · automatic model fallback</p>
+<p align="center"><a href="https://ai-coding-agent-omega-six.vercel.app/"><b>▶ Live Demo</b></a> &nbsp;|&nbsp; <a href="https://github.com/Mymudh/agentic-software-development-assistant"><b>💻 Code</b></a></p>
+</td>
+<td width="50%" valign="top">
+<h3 align="center">📚 Document Intelligence</h3>
+<p align="center"><i>Ask your PDFs, get answers with proof</i></p>
+<p align="center">
+<img src="https://img.shields.io/badge/RAG-6C5CE7?style=for-the-badge" alt="RAG">
+<img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge" alt="FAISS">
+</p>
+<p align="center">Semantic search · file and page citations</p>
+<p align="center"><a href="https://ai-document-chat-rag.vercel.app/"><b>▶ Live Demo</b></a> &nbsp;|&nbsp; <a href="https://github.com/Mymudh/enterprise-document-intelligence"><b>💻 Code</b></a></p>
+</td>
+</tr>
+</table>
 
 ## 💼 Experience
 
-- **AI/ML Intern, Nexvia Technologies** (Oct – Nov 2026): real-time fraud detection (95%+ recall, under 100 ms) and autonomous driving perception (30+ FPS)
-- **AI/ML Intern, iHub-Data, IIIT Hyderabad** (Sep – Nov 2026): LLM apps with LangChain and LangGraph, 90%+ SQL accuracy
-- **AI/ML Program Associate, iHub-Data, IIIT Hyderabad** (Feb – Aug 2026): 24-week program, 4 end-to-end AI projects
+```text
+$ git log --career
+
+● Oct – Nov 2026   AI/ML Intern @ Nexvia Technologies
+│   + real-time fraud detection: 95%+ recall, under 100 ms
+│   + autonomous driving perception: 30+ FPS
+│
+● Sep – Nov 2026   AI/ML Intern @ iHub-Data, IIIT Hyderabad
+│   + LLM apps with LangChain and LangGraph
+│   + 90%+ SQL accuracy
+│
+● Feb – Aug 2026   AI/ML Program Associate @ iHub-Data, IIIT Hyderabad
+    + 24-week program
+    + 4 end-to-end AI projects
+```
 
 ## 🧰 Tech Stack
 
@@ -85,9 +138,3 @@ I’m an **AI Engineer** from Hyderabad who builds and deploys practical **Gener
 **B.Tech, Electronics & Communication Engineering**, St. Martin's Engineering College (2024 – 2028, expected)
 
 [AI/ML Training, IIIT Hyderabad](https://drive.google.com/file/d/1pMYZOwH8XKyU6sN_xFD-9D4mpeJ7N5in/view?usp=sharing) · [Oracle Foundations Associate](https://drive.google.com/file/d/1s1V6XKRVNUE6jgs3xsnsocCbB8c22btO/view?usp=sharing) · [Intro to Generative AI](https://drive.google.com/file/d/1iD38y3n3ZMMcSMHm1n3YI-2WRvcq1hkr/view?usp=sharing) · [Prime AI/ML](https://drive.google.com/file/d/1T63VjQoXEEg3Cr9LWyGOSNoApMMl8khF/view?usp=sharing)
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Mymudh&theme=tokyonight&hide_border=true" alt="GitHub streak statistics">
-</p>
