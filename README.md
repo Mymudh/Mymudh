@@ -1,4 +1,4 @@
-<img width="1200" height="345" alt="BANNER" src="https://github.com/user-attachments/assets/1f014b87-e1f2-4f48-bb07-2ec82cfcb0d0" />
+<p align="center"><img src="https://github.com/user-attachments/assets/1f014b87-e1f2-4f48-bb07-2ec82cfcb0d0" width="650" alt="Shaik Maimood, AI Engineer"></p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mymudh-shaik-9b8726353"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
