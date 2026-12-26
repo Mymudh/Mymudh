@@ -1,4 +1,3 @@
-DRAG-BANNER-HERE
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mymudh-shaik-9b8726353"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
