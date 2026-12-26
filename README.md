@@ -14,11 +14,16 @@
 
 ## 👨‍💻 About Me
 
-<img src="https://img.shields.io/badge/PROFILE-7C3AED?style=flat-square" alt="PROFILE"> <sub>Agentic AI Engineer building reliable, production-minded LLM applications</sub><br>
-<img src="https://img.shields.io/badge/EXPERTISE-2563EB?style=flat-square" alt="EXPERTISE"> <sub>Multi-agent orchestration, RAG, LLM fine-tuning and evaluation</sub><br>
-<img src="https://img.shields.io/badge/DELIVERY-0891B2?style=flat-square" alt="DELIVERY"> <sub>FastAPI services, Docker and deployed applications with live demos</sub><br>
-<img src="https://img.shields.io/badge/IMPACT-15803D?style=flat-square" alt="IMPACT"> <sub>96.3% intent accuracy and 97% Recall@4 across flagship projects</sub><br>
-<img src="https://img.shields.io/badge/GOAL-BE185D?style=flat-square" alt="GOAL"> <sub>Seeking an AI Engineer role to build scalable, trustworthy AI</sub><br>
+> <sub><b>“I don’t just prompt models. I build systems that plan, retrieve, act and verify.”</b></sub>
+
+<img src="https://img.shields.io/badge/PROFILE-7C3AED?style=flat-square" alt="PROFILE"> <sub>Agentic AI Engineer from Hyderabad who turns LLMs into reliable products that solve real problems</sub><br>
+<img src="https://img.shields.io/badge/EXPERTISE-2563EB?style=flat-square" alt="EXPERTISE"> <sub>Multi-agent orchestration with LangGraph and MCP, RAG, tool calling, QLoRA fine-tuning and LLM evaluation</sub><br>
+<img src="https://img.shields.io/badge/DELIVERY-0891B2?style=flat-square" alt="DELIVERY"> <sub>End-to-end builds with FastAPI, React and Docker, deployed on Vercel and Render with live demos</sub><br>
+<img src="https://img.shields.io/badge/IMPACT-15803D?style=flat-square" alt="IMPACT"> <sub>96.3% intent accuracy on support tickets, plus 97% Recall@4 and 95% faithfulness on AgentDesk</sub><br>
+<img src="https://img.shields.io/badge/EXPLORING-D97706?style=flat-square" alt="EXPLORING"> <sub>Deeper work in Deep Learning, NLP, Computer Vision and observability for AI agents</sub><br>
+<img src="https://img.shields.io/badge/GOAL-BE185D?style=flat-square" alt="GOAL"> <sub>Seeking an AI Engineer role to build scalable, trustworthy AI with a strong engineering team</sub><br>
+
+<p align="center"><img src="https://img.shields.io/badge/%F0%9F%A7%A0%20PLAN-7C3AED?style=flat-square" alt="🧠 PLAN"> <sub>➜</sub> <img src="https://img.shields.io/badge/%F0%9F%94%8E%20RETRIEVE-2563EB?style=flat-square" alt="🔎 RETRIEVE"> <sub>➜</sub> <img src="https://img.shields.io/badge/%E2%9A%A1%20ACT-0891B2?style=flat-square" alt="⚡ ACT"> <sub>➜</sub> <img src="https://img.shields.io/badge/%E2%9C%85%20VERIFY-15803D?style=flat-square" alt="✅ VERIFY"></p>
 
 ## 🚀 Featured Projects
 
