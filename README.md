@@ -1,5 +1,12 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:030714,60:0A1A45,100:1D4ED8&height=220&section=header&text=Shaik%20Maimood&fontSize=56&fontColor=ffffff&desc=AI%20Engineer%20%7C%20Generative%20AI%20%7C%20RAG%20%7C%20Agentic%20AI%20%7C%20LLMs&descSize=20&descAlignY=72" alt="Shaik Maimood, AI Engineer" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:030714,60:0A1A45,100:1D4ED8&height=220&section=header&text=Shaik%20Maimood&fontSize=56&fontColor=ffffff&desc=AI%20Engineer%20%7C%20Generative%20AI%20%7C%20RAG%20%7C%20AI%20Agents%20%7C%20LLMs&descSize=20&descAlignY=72" alt="Shaik Maimood, AI Engineer" width="100%">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/%F0%9F%A7%AD%20Planner-7C3AED?style=for-the-badge" alt="Planner agent"> ➜
+  <img src="https://img.shields.io/badge/%F0%9F%94%8E%20Retriever-2563EB?style=for-the-badge" alt="Retriever agent"> ➜
+  <img src="https://img.shields.io/badge/%F0%9F%92%BB%20Coder-0891B2?style=for-the-badge" alt="Coder agent"> ➜
+  <img src="https://img.shields.io/badge/%F0%9F%A7%90%20Critic-15803D?style=for-the-badge" alt="Critic agent">
 </p>
 
 <p align="center">
@@ -26,16 +33,6 @@ I’m an **AI Engineer** from Hyderabad who builds and deploys practical **Gener
 | 🚀 15+ | 🎯 96.3% | 🔍 97% | ✅ 96% |
 |:---:|:---:|:---:|:---:|
 | Projects built | Intent accuracy<br><sub>Support LLM</sub> | Recall@4<br><sub>AgentDesk</sub> | Test coverage<br><sub>AgentDesk</sub> |
-
-</div>
-
-<div align="center">
-
-| 🧭 Planner | 🔎 Retriever | 💻 Coder | 🧐 Critic |
-|:---:|:---:|:---:|:---:|
-| Plans the task | Finds the context | Writes the code | Checks quality |
-
-<sub>🤖 The kind of AI agent teams I like to build</sub>
 
 </div>
 
