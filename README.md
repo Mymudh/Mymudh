@@ -1,19 +1,22 @@
 # 💫 About Me
 
-AI/ML Engineer focused on developing intelligent applications and scalable AI solutions using Machine Learning, Deep Learning, Generative AI and Agentic AI.
+## 👨‍💻 About Me
 
-- 🔭 Building advanced AI/ML, LLM-powered and Agentic AI applications.
-- 🌱 Exploring Multi-Agent Systems, RAG, LLM Fine-Tuning and MLOps.
-- 💼 AI/ML Training & Internship Experience – iHub-Data, IIIT Hyderabad.
-- 🎓 B.Tech in Electronics & Communication Engineering.
-- 🤝 Interested in AI research, open-source contributions and innovative projects.
+**🔭 Building intelligent applications using Machine Learning, Deep Learning, Generative AI and Agentic AI.**  
+**🌱 Exploring LLMs, Advanced RAG, Multi-Agent Systems, Fine-Tuning and MLOps.**  
+**👯 Interested in collaborating on AI/ML projects and open-source innovations.**  
+**💬 Ask me about Python, Machine Learning, Deep Learning and Generative AI.**  
+**💼 AI/ML Training & Internship Experience – iHub-Data, IIIT Hyderabad.**  
+**🎓 B.Tech in Electronics & Communication Engineering.**  
+**⚡ Passionate about developing scalable AI solutions and intelligent systems.**
 
-## 🌐 Connect With Me
+## 🌐 Socials
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mymudh)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mymudh-shaik-9b8726353/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/_mymudhh_)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mymudhh@gmail.com)
+[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/Mymudh%20Shaik)
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_mymudhh_)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mymudh-shaik-9b8726353/)
+[![CodePen](https://img.shields.io/badge/CodePen-000000?logo=codepen&logoColor=white)](https://codepen.io/500100)
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mymudhh@gmail.com)
 
 # 🧠 Technical Skills & Tech Stack
 
@@ -29,7 +32,7 @@ AI/ML Engineer focused on developing intelligent applications and scalable AI so
 
 ### 🤖 Machine Learning & Deep Learning
 
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![XGBoost](https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge)
 ![LightGBM](https://img.shields.io/badge/LightGBM-00A000?style=for-the-badge)
 ![CatBoost](https://img.shields.io/badge/CatBoost-FFCC00?style=for-the-badge)
@@ -38,16 +41,18 @@ AI/ML Engineer focused on developing intelligent applications and scalable AI so
 ![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
 ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
 ![Optuna](https://img.shields.io/badge/Optuna-4B32C3?style=for-the-badge)
+![ONNX](https://img.shields.io/badge/ONNX-005CED?style=for-the-badge)
+![TensorRT](https://img.shields.io/badge/TensorRT-76B900?style=for-the-badge)
 
-### 🧬 NLP, Computer Vision & Data Processing
+### 👁️ NLP & Computer Vision
 
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 ![Dlib](https://img.shields.io/badge/Dlib-008000?style=for-the-badge)
 ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![Sentence Transformers](https://img.shields.io/badge/Sentence_Transformers-2563EB?style=for-the-badge)
 ![Transformers](https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge)
+![Sentence Transformers](https://img.shields.io/badge/Sentence_Transformers-2563EB?style=for-the-badge)
 
-### 🧠 Generative AI, LLMs & Fine-Tuning
+### 🧬 Generative AI, LLMs & Fine-Tuning
 
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![Google Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
@@ -67,7 +72,7 @@ AI/ML Engineer focused on developing intelligent applications and scalable AI so
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
 ![CrewAI](https://img.shields.io/badge/CrewAI-7B61FF?style=for-the-badge)
 ![AutoGen](https://img.shields.io/badge/AutoGen-0078D4?style=for-the-badge)
-![MCP](https://img.shields.io/badge/MCP-6C5CE7?style=for-the-badge)
+![MCP](https://img.shields.io/badge/Model_Context_Protocol-6C5CE7?style=for-the-badge)
 ![AI Agents](https://img.shields.io/badge/AI_Agents-7C3AED?style=for-the-badge)
 ![Tool Calling](https://img.shields.io/badge/Tool_Calling-2563EB?style=for-the-badge)
 
@@ -80,7 +85,7 @@ AI/ML Engineer focused on developing intelligent applications and scalable AI so
 ![Weaviate](https://img.shields.io/badge/Weaviate-00A98F?style=for-the-badge)
 ![Milvus](https://img.shields.io/badge/Milvus-00A1EA?style=for-the-badge)
 
-### 📊 LLMOps, Evaluation & Observability
+### 📊 LLMOps, MLOps & AI Evaluation
 
 ![LangSmith](https://img.shields.io/badge/LangSmith-1C3C3C?style=for-the-badge)
 ![Langfuse](https://img.shields.io/badge/Langfuse-000000?style=for-the-badge)
@@ -89,8 +94,9 @@ AI/ML Engineer focused on developing intelligent applications and scalable AI so
 ![Evidently AI](https://img.shields.io/badge/Evidently_AI-FF6B35?style=for-the-badge)
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge)
+![DVC](https://img.shields.io/badge/DVC-13ADC7?style=for-the-badge)
 
-### ⚙️ Backend Development & APIs
+### ⚙️ Backend Development & API Engineering
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
@@ -106,13 +112,12 @@ AI/ML Engineer focused on developing intelligent applications and scalable AI so
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 
-### ☁️ Cloud, DevOps, MLOps & Deployment
+### ☁️ Cloud, DevOps & Deployment
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
-![DVC](https://img.shields.io/badge/DVC-13ADC7?style=for-the-badge)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
@@ -127,6 +132,8 @@ AI/ML Engineer focused on developing intelligent applications and scalable AI so
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![PyCharm](https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white)
 ![Anaconda](https://img.shields.io/badge/Anaconda-44A833?style=for-the-badge&logo=anaconda&logoColor=white)
+
+---
 
 ## 🧩 Core AI Engineering Concepts
 
@@ -143,7 +150,7 @@ AI/ML Engineer focused on developing intelligent applications and scalable AI so
 - MLOps, LLMOps & CI/CD Pipelines
 - AI Model Serving, Monitoring & Deployment
 
-## 📈 GitHub Profile
+## 📊 GitHub Profile
 
 [![](https://visitcount.itsvg.in/api?id=Mymudh&icon=0&color=0)](https://visitcount.itsvg.in)
 
@@ -151,4 +158,4 @@ AI/ML Engineer focused on developing intelligent applications and scalable AI so
 
 ⭐ Building intelligent systems. Learning continuously. Engineering the future with AI.
 
-**Shaik Maimood | AI/ML & Generative AI Developer**
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
