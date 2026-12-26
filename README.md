@@ -1,10 +1,10 @@
 <div align="center">
 
-# Hi, I’m Mymudh Shaik 👋
+<img width="100%" alt="Header" src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,100:8957e5&height=220&section=header&text=Mymudh%20Shaik&fontColor=ffffff&fontSize=56&animation=fadeIn"/>
 
-### AI/ML Engineer · Generative AI · Agentic AI
+<img alt="Roles" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=600&lines=AI%2FML+Engineer;Generative+AI+%26+Agentic+AI;RAG+%7C+LLMs+%7C+Fine-Tuning;From+Model+to+Deployment"/>
 
-*Building practical, intelligent systems from model to deployment*
+<img width="100%" alt="3D pipeline: data, models, deploy" src="./assets/ai-stack.svg"/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mymudh-shaik-9b8726353/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mymudhh@gmail.com)
@@ -30,6 +30,21 @@ B.Tech in Electronics & Communication Engineering, focused on Machine Learning a
 | **AI/ML Engineering** | Machine Learning, Deep Learning, NLP, Computer Vision |
 | **Generative AI** | LLMs, RAG, AI Agents, Agentic AI, Fine-Tuning |
 | **Backend & Deployment** | FastAPI, Django, REST APIs, Docker, AWS |
+
+## ⚙️ How I Approach AI Projects
+
+```mermaid
+flowchart LR
+    A[Problem] --> B[Data] --> C[Model / RAG] --> D[Evaluate] --> E[API] --> F[Deploy]
+    D -. improve .-> C
+```
+
+## 🗺️ Current Focus
+
+- **LLM applications:** retrieval quality, grounding and evaluation
+- **Agentic AI:** tool calling and multi-step workflows
+- **Model adaptation:** LoRA and QLoRA fine-tuning
+- **Production:** FastAPI, Docker, MLflow and CI/CD
 
 ## 🧰 Tech Stack
 
@@ -93,10 +108,25 @@ B.Tech in Electronics & Communication Engineering, focused on Machine Learning a
 ![PyCharm](https://img.shields.io/badge/PyCharm-000000?style=flat-square&logo=pycharm&logoColor=white)
 ![Anaconda](https://img.shields.io/badge/Anaconda-44A833?style=flat-square&logo=anaconda&logoColor=white)
 
+## 📊 GitHub Activity
+
+<div align="center">
+
+![3D contributions](./profile-3d-contrib/profile-night-rainbow.svg)
+
+![Streak](https://streak-stats.demolab.com?user=Mymudh&theme=tokyonight&hide_border=true)
+
+![Snake animation](./dist/github-snake-dark.svg)
+
+</div>
+
 ---
+
 
 <div align="center">
 
 **Open to AI Engineer, ML Engineer and Generative AI opportunities**
 
 </div>
+
+<img width="100%" alt="Footer" src="https://capsule-render.vercel.app/api?type=waving&color=0:8957e5,100:1f6feb&height=120&section=footer"/>
