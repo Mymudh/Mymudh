@@ -14,13 +14,29 @@
 
 ## 👨‍💻 About Me
 
-<table width="100%">
-<tr><td width="18%"><img src="https://img.shields.io/badge/ROLE-7C3AED?style=flat-square" alt="ROLE"></td><td><sub>AI Engineer from Hyderabad, specializing in Generative AI, RAG and agentic systems</sub></td></tr>
-<tr><td width="18%"><img src="https://img.shields.io/badge/BUILD-2563EB?style=flat-square" alt="BUILD"></td><td><sub>Multi-agent workflows with LangGraph, MCP and FastAPI</sub></td></tr>
-<tr><td width="18%"><img src="https://img.shields.io/badge/TUNE-DB2777?style=flat-square" alt="TUNE"></td><td><sub>LLM fine-tuning with QLoRA, reaching 96.3% intent accuracy</sub></td></tr>
-<tr><td width="18%"><img src="https://img.shields.io/badge/EXPLORE-0891B2?style=flat-square" alt="EXPLORE"></td><td><sub>Deep Learning, NLP and Computer Vision</sub></td></tr>
-<tr><td width="18%"><img src="https://img.shields.io/badge/STUDY-D97706?style=flat-square" alt="STUDY"></td><td><sub>B.Tech in Electronics &amp; Communication Engineering, 2024 – 2028</sub></td></tr>
-<tr><td width="18%"><img src="https://img.shields.io/badge/OPEN%20TO-15803D?style=flat-square" alt="OPEN TO"></td><td><sub>AI Engineer roles and ML/AI collaborations</sub></td></tr>
+<p align="center"><sub><b>Agentic AI Engineer from Hyderabad, turning LLMs into reliable, working products.</b></sub></p>
+
+<table>
+<tr>
+<td width="500" valign="top">
+<img src="https://img.shields.io/badge/%F0%9F%A4%96%20WHAT%20I%20BUILD-7C3AED?style=for-the-badge" alt="🤖 WHAT I BUILD"><br><br>
+<sub>▸ Multi-agent systems with LangGraph and MCP<br>▸ RAG pipelines with cited, grounded answers</sub>
+</td>
+<td width="500" valign="top">
+<img src="https://img.shields.io/badge/%E2%9A%99%EF%B8%8F%20HOW%20I%20SHIP-2563EB?style=for-the-badge" alt="⚙️ HOW I SHIP"><br><br>
+<sub>▸ FastAPI backends and Dockerized services<br>▸ Live demos on Vercel and Render</sub>
+</td>
+</tr>
+<tr>
+<td width="500" valign="top">
+<img src="https://img.shields.io/badge/%F0%9F%8E%AF%20PROVEN%20RESULTS-0F766E?style=for-the-badge" alt="🎯 PROVEN RESULTS"><br><br>
+<sub>▸ 96.3% intent accuracy after QLoRA fine-tuning<br>▸ 97% Recall@4 on the AgentDesk platform</sub>
+</td>
+<td width="500" valign="top">
+<img src="https://img.shields.io/badge/%F0%9F%9A%80%20WHAT%E2%80%99S%20NEXT-BE185D?style=for-the-badge" alt="🚀 WHAT’S NEXT"><br><br>
+<sub>▸ Going deeper in Deep Learning, NLP and Vision<br>▸ Open to AI Engineer roles and collaborations</sub>
+</td>
+</tr>
 </table>
 
 ## 🚀 Featured Projects
