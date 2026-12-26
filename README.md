@@ -1,5 +1,12 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,60:0F2A5F,100:2563EB&height=150&section=header&text=Shaik%20Maimood&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=32&desc=Agentic%20AI%20Engineer%20%20%7C%20%20Generative%20AI%20%20%7C%20%20RAG%20%20%7C%20%20LLMs&descSize=15&descAlignY=56" alt="Shaik Maimood, Agentic AI Engineer" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,35:2563EB,70:7C3AED,100:DB2777&height=210&section=header&text=Shaik%20Maimood&fontSize=48&fontColor=ffffff&animation=twinkling&fontAlignY=34&desc=%E2%9A%A1%20Agentic%20AI%20Engineer%20%E2%9A%A1&descSize=20&descAlignY=56" alt="Shaik Maimood, Agentic AI Engineer" width="100%">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/%F0%9F%A4%96%20AI%20AGENTS-7C3AED?style=for-the-badge" alt="🤖 AI AGENTS">
+  <img src="https://img.shields.io/badge/%F0%9F%94%8E%20RAG-2563EB?style=for-the-badge" alt="🔎 RAG">
+  <img src="https://img.shields.io/badge/%F0%9F%A7%A0%20LLMs-0891B2?style=for-the-badge" alt="🧠 LLMs">
+  <img src="https://img.shields.io/badge/%F0%9F%8E%AF%20FINE-TUNING-DB2777?style=for-the-badge" alt="🎯 FINE-TUNING">
 </p>
 
 <p align="center">
@@ -139,3 +146,7 @@
 <td width="500" align="center">🤖 <b>Prime AI/ML Batch</b><br>Apna College &nbsp; <a href="https://drive.google.com/file/d/1T63VjQoXEEg3Cr9LWyGOSNoApMMl8khF/view?usp=sharing"><img src="https://img.shields.io/badge/View-1D4ED8?style=flat-square" alt="View" height="22"></a></td>
 </tr>
 </table>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,35:2563EB,70:7C3AED,100:DB2777&height=100&section=footer" alt="" width="100%">
+</p>
