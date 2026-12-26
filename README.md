@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0F172A,30:6D28D9,65:DB2777,100:F59E0B&height=190&text=SHAIK%20MAIMOOD&fontSize=46&fontColor=ffffff&animation=scaleIn&fontAlignY=42&desc=%E2%9A%A1%20AGENTIC%20AI%20ENGINEER%20%20%E2%80%A2%20%20Plan%20%E2%86%92%20Retrieve%20%E2%86%92%20Act%20%E2%86%92%20Verify%20%E2%9A%A1&descSize=16&descAlignY=68" alt="Shaik Maimood, Agentic AI Engineer" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0F172A,30:6D28D9,65:DB2777,100:F59E0B&height=130&text=SHAIK%20MAIMOOD&fontSize=34&fontColor=ffffff&animation=scaleIn&fontAlignY=40&desc=Agentic%20AI%20Engineer%20%20%7C%20%20Generative%20AI%20Engineer%20%20%7C%20%20AI%20Engineer&descSize=14&descAlignY=72" alt="Shaik Maimood, Agentic AI Engineer" width="100%">
 </p>
 
 <p align="center">
