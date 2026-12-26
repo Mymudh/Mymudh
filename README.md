@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:030714,60:0A1A45,100:1D4ED8&height=140&section=header&text=Shaik%20Maimood&fontSize=36&fontColor=ffffff&desc=AI%20Engineer%20%7C%20Generative%20AI%20%7C%20RAG%20%7C%20AI%20Agents%20%7C%20LLMs&descSize=14&descAlignY=75&fontAlignY=42" alt="Shaik Maimood, AI Engineer" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:1D4ED8,50:7C3AED,100:06B6D4&height=230&text=Shaik%20Maimood&fontSize=46&fontColor=ffffff&stroke=38BDF8&strokeWidth=1&animation=fadeIn&fontAlignY=44&desc=%E2%9A%A1%20AGENTIC%20AI%20ENGINEER%20%E2%9A%A1&descSize=20&descAlignY=66" alt="Shaik Maimood, Agentic AI Engineer" width="100%">
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2200&pause=1200&color=38BDF8&background=050B1A00&center=false&vCenter=false&multiline=true&repeat=true&width=460&height=130&lines=%3E+initializing+shaik.ai+...;%3E+loading%3A+LLMs+%7C+RAG+%7C+AI+Agents;%3E+fine-tuning%3A+Qwen3-8B+with+QLoRA;%3E+status%3A+open+to+AI+Engineer+roles+%E2%9C%94" alt="AI Engineer building LLMs, RAG and AI agents, fine-tuning with QLoRA, open to AI Engineer roles">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=900&color=38BDF8&center=true&vCenter=true&width=700&height=50&lines=%F0%9F%A7%A0+Plan++%E2%86%92++%F0%9F%94%8E+Retrieve++%E2%86%92++%E2%9A%A1+Act++%E2%86%92++%E2%9C%85+Verify;%F0%9F%A4%96+Building+multi-agent+systems+with+LangGraph+%2B+MCP;%F0%9F%93%9A+Grounding+LLMs+with+RAG;%F0%9F%8E%AF+Fine-tuning+Qwen3-8B+with+QLoRA" alt="Plan, retrieve, act, verify: multi-agent systems, RAG and LLM fine-tuning">
 </p>
 
 <p align="center">
