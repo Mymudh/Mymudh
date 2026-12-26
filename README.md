@@ -1,5 +1,5 @@
 <p align="center">
-
+  <img src="./BANNER.gif" alt="Shaik Maimood, AI Engineer" width="100%">
 </p>
 
 <p align="center">
