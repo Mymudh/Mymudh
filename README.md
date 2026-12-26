@@ -1,10 +1,6 @@
 <div align="center">
 
-<img width="100%" alt="Header" src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,100:8957e5&height=220&section=header&text=Mymudh%20Shaik&fontColor=ffffff&fontSize=56&animation=fadeIn"/>
-
-<img alt="Roles" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=600&lines=AI%2FML+Engineer;Generative+AI+%26+Agentic+AI;RAG+%7C+LLMs+%7C+Fine-Tuning;From+Model+to+Deployment"/>
-
-<img width="100%" alt="3D pipeline: data, models, deploy" src="./assets/ai-stack.svg"/>
+<img width="100%" alt="Mymudh Shaik, AI Engineer" src="./header.svg"/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mymudh-shaik-9b8726353/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mymudhh@gmail.com)
@@ -26,36 +22,6 @@ AI Engineer specializing in **Generative AI, RAG and agentic systems**, with han
 |:---:|:---:|:---:|
 | Intent accuracy<br><sub>QLoRA support model</sub> | Recall@4<br><sub>AgentDesk</sub> | Faithfulness<br><sub>AgentDesk</sub> |
 
-## 🌟 Featured Projects
-
-### 🤖 AgentDesk: Multi-Agent AI Research Platform
-Six-agent LangGraph system with an MCP server, human-in-the-loop plan review and a Critic loop. Delivers cited reports with 96% test coverage and 80% lower research-step latency.
-
-`LangGraph · MCP · Gemini · ChromaDB · FastAPI · React`
-
-[**Live Demo**](https://frontend-psi-three-35.vercel.app/) · [**Source Code**](https://github.com/Mymudh/agentdesk-multi-agent-research-platform)
-
-### 🧠 Customer Support LLM Fine-Tuning
-Qwen3-8B for 27-class intent classification, priority scoring and reply drafting. On 216 held-out tickets, intent accuracy rose from 80.1% to 96.3% and placeholder fidelity from 60.2% to 85.2%.
-
-`QLoRA · PEFT · Hugging Face · FastAPI · Docker`
-
-[**Live Demo**](https://customer-support-llm-finetuning-qlora-vercel-fronten-rjeqyjgh2.vercel.app/) · [**Source Code**](https://github.com/Mymudh/customer-support-llm-finetuning-qlora)
-
-### 💻 AI Coding Assistant
-Code generation, analysis and debugging through three prompt modes, with streamed responses and automatic model fallback.
-
-`Python · Gemini API · FastAPI · React`
-
-[**Live Demo**](https://ai-coding-agent-omega-six.vercel.app/) · [**Source Code**](https://github.com/Mymudh/agentic-software-development-assistant)
-
-### 📄 Enterprise Document Intelligence
-Question answering over PDFs with file and page citations, semantic search and document summarization.
-
-`RAG · FAISS · Gemini · FastAPI · React`
-
-[**Live Demo**](https://ai-document-chat-rag.vercel.app/) · [**Source Code**](https://github.com/Mymudh/enterprise-document-intelligence)
-
 ## 💼 Experience
 
 **AI/ML Intern · Nexvia Technologies** (Oct – Nov 2026)
@@ -73,24 +39,96 @@ Question answering over PDFs with file and page citations, semantic search and d
 
 ## 🧰 Tech Stack
 
-| Area | Tools |
-|---|---|
-| **Agentic AI** | AI Agents, Multi-Agent Systems, LangGraph, LangChain, MCP, Tool Calling |
-| **Generative AI & NLP** | LLMs, Prompt Engineering, Gemini API, OpenAI API, Hugging Face |
-| **RAG & Search** | Agentic RAG, Embeddings, FAISS, ChromaDB, Semantic Search |
-| **Fine-Tuning & Evaluation** | PEFT, LoRA, QLoRA, Transfer Learning, LLM-as-a-Judge |
-| **ML & Vision** | PyTorch, scikit-learn, XGBoost, CNN, OpenCV, YOLO, MediaPipe |
-| **Programming** | Python, C++, SQL |
-| **Backend & Deployment** | FastAPI, REST APIs, Docker, n8n, Vercel, Render |
-| **Cloud & MLOps** | AWS (EC2, S3, Bedrock), MLflow, Weights & Biases, Langfuse, LangSmith |
-| **Data & Tools** | PostgreSQL, MySQL, Kafka, NumPy, Pandas, Matplotlib, Streamlit, Git, Colab |
+<div align="center">
 
-## 📜 Certifications
+<img width="85%" alt="Layered 3D tech stack" src="./tech-stack.svg"/>
 
-- [AI/ML Training Program · IIIT Hyderabad, iHub-Data](https://drive.google.com/file/d/1pMYZOwH8XKyU6sN_xFD-9D4mpeJ7N5in/view?usp=sharing) (2026)
-- [Oracle Certified Foundations Associate · Oracle University](https://drive.google.com/file/d/1s1V6XKRVNUE6jgs3xsnsocCbB8c22btO/view?usp=sharing) (2026)
-- [Introduction to Generative AI · Simplilearn](https://drive.google.com/file/d/1iD38y3n3ZMMcSMHm1n3YI-2WRvcq1hkr/view?usp=sharing) (2026)
-- [Prime AI/ML Batch · Apna College](https://drive.google.com/file/d/1T63VjQoXEEg3Cr9LWyGOSNoApMMl8khF/view?usp=sharing) (2026)
+### 🤖 Agentic AI
+
+![AI Agents](https://img.shields.io/badge/AI%20Agents-E11D74?style=for-the-badge)
+![Multi-Agent Systems](https://img.shields.io/badge/Multi--Agent%20Systems-7C3AED?style=for-the-badge)
+![LangGraph](https://img.shields.io/badge/LangGraph-2563EB?style=for-the-badge&logo=langgraph&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-0891B2?style=for-the-badge&logo=langchain&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-059669?style=for-the-badge)
+![Tool Calling](https://img.shields.io/badge/Tool%20Calling-E11D74?style=for-the-badge)
+
+### ✨ Generative AI & NLP
+
+![LLMs](https://img.shields.io/badge/LLMs-E11D74?style=for-the-badge)
+![NLP](https://img.shields.io/badge/NLP-7C3AED?style=for-the-badge)
+![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-2563EB?style=for-the-badge)
+![Gemini API](https://img.shields.io/badge/Gemini%20API-0891B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![OpenAI API](https://img.shields.io/badge/OpenAI%20API-059669?style=for-the-badge)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-E11D74?style=for-the-badge&logo=huggingface&logoColor=white)
+
+### 🔎 RAG & Vector Search
+
+![RAG](https://img.shields.io/badge/RAG-E11D74?style=for-the-badge)
+![Agentic RAG](https://img.shields.io/badge/Agentic%20RAG-7C3AED?style=for-the-badge)
+![Embeddings](https://img.shields.io/badge/Embeddings-2563EB?style=for-the-badge)
+![FAISS](https://img.shields.io/badge/FAISS-0891B2?style=for-the-badge)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-059669?style=for-the-badge)
+![Semantic Search](https://img.shields.io/badge/Semantic%20Search-E11D74?style=for-the-badge)
+
+### 🎛️ Fine-Tuning & Evaluation
+
+![PEFT](https://img.shields.io/badge/PEFT-E11D74?style=for-the-badge)
+![LoRA](https://img.shields.io/badge/LoRA-7C3AED?style=for-the-badge)
+![QLoRA](https://img.shields.io/badge/QLoRA-2563EB?style=for-the-badge)
+![Transfer Learning](https://img.shields.io/badge/Transfer%20Learning-0891B2?style=for-the-badge)
+![LLM Evaluation](https://img.shields.io/badge/LLM%20Evaluation-059669?style=for-the-badge)
+![LLM-as-a-Judge](https://img.shields.io/badge/LLM--as--a--Judge-E11D74?style=for-the-badge)
+
+### 🧠 ML & Computer Vision
+
+![PyTorch](https://img.shields.io/badge/PyTorch-E11D74?style=for-the-badge&logo=pytorch&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-7C3AED?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-2563EB?style=for-the-badge)
+![CNN](https://img.shields.io/badge/CNN-0891B2?style=for-the-badge)
+![Hyperparameter Tuning](https://img.shields.io/badge/Hyperparameter%20Tuning-059669?style=for-the-badge)
+![OpenCV](https://img.shields.io/badge/OpenCV-E11D74?style=for-the-badge&logo=opencv&logoColor=white)
+![YOLO](https://img.shields.io/badge/YOLO-7C3AED?style=for-the-badge)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-2563EB?style=for-the-badge&logo=mediapipe&logoColor=white)
+
+### 💻 Programming
+
+![Python](https://img.shields.io/badge/Python-E11D74?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-7C3AED?style=for-the-badge&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-2563EB?style=for-the-badge)
+
+### 🚀 Backend & Deployment
+
+![FastAPI](https://img.shields.io/badge/FastAPI-E11D74?style=for-the-badge&logo=fastapi&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST%20APIs-7C3AED?style=for-the-badge)
+![Docker](https://img.shields.io/badge/Docker-2563EB?style=for-the-badge&logo=docker&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-0891B2?style=for-the-badge&logo=n8n&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-059669?style=for-the-badge&logo=vercel&logoColor=white)
+![Render](https://img.shields.io/badge/Render-E11D74?style=for-the-badge&logo=render&logoColor=white)
+
+### ☁️ Cloud & MLOps
+
+![AWS EC2](https://img.shields.io/badge/AWS%20EC2-E11D74?style=for-the-badge)
+![AWS S3](https://img.shields.io/badge/AWS%20S3-7C3AED?style=for-the-badge)
+![AWS Bedrock](https://img.shields.io/badge/AWS%20Bedrock-2563EB?style=for-the-badge)
+![MLflow](https://img.shields.io/badge/MLflow-0891B2?style=for-the-badge&logo=mlflow&logoColor=white)
+![Weights & Biases](https://img.shields.io/badge/Weights%20%26%20Biases-059669?style=for-the-badge&logo=weightsandbiases&logoColor=white)
+![Langfuse](https://img.shields.io/badge/Langfuse-E11D74?style=for-the-badge)
+![LangSmith](https://img.shields.io/badge/LangSmith-7C3AED?style=for-the-badge)
+
+### 🗄️ Data & Tools
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-E11D74?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-7C3AED?style=for-the-badge&logo=mysql&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-2563EB?style=for-the-badge&logo=apachekafka&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-0891B2?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-059669?style=for-the-badge&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-E11D74?style=for-the-badge)
+![Streamlit](https://img.shields.io/badge/Streamlit-7C3AED?style=for-the-badge&logo=streamlit&logoColor=white)
+![Git](https://img.shields.io/badge/Git-2563EB?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-0891B2?style=for-the-badge&logo=github&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Google%20Colab-059669?style=for-the-badge&logo=googlecolab&logoColor=white)
+
+</div>
 
 ## 📊 GitHub Activity
 
