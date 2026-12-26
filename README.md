@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./ai-banner.gif" alt="Shaik Maimood, AI Engineer" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:000000,60:0b1f4d,100:2563eb&height=200&text=Shaik%20Maimood&fontSize=50&fontColor=ffffff&animation=twinkling&fontAlignY=42&desc=AI%20Engineer%20%7C%20Generative%20AI%20%7C%20Agentic%20Systems&descSize=18&descAlignY=68" alt="Shaik Maimood, AI Engineer" width="100%">
 </p>
 
 <p align="center">
