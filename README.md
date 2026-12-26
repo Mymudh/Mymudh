@@ -21,12 +21,24 @@
 
 ## 👨‍💻 About Me
 
-I’m an **AI Engineer** from Hyderabad who builds and deploys practical **Generative AI** applications, from RAG pipelines to multi-agent systems.
+I’m an **AI Engineer** based in Hyderabad, focused on turning **Generative AI** ideas into working, measurable products. I build **RAG pipelines, multi-agent systems and fine-tuned LLMs**, and ship them with **FastAPI and Docker**.
 
-- 🔭 **Building:** LLM applications, RAG pipelines and agentic AI systems
-- 🌱 **Exploring:** Deep Learning, NLP, Computer Vision and LLM fine-tuning
-- 🎓 **Studying:** B.Tech in Electronics & Communication Engineering
-- 🤝 **Open to:** AI Engineer roles and ML/AI collaborations
+<table>
+<tr>
+<td width="33%" align="center" valign="top">
+<h3>🤖 Agentic AI</h3>
+<p>Multi-agent workflows with LangGraph, MCP and tool calling</p>
+</td>
+<td width="33%" align="center" valign="top">
+<h3>🔎 RAG Systems</h3>
+<p>Grounded, cited answers using ChromaDB and FAISS</p>
+</td>
+<td width="33%" align="center" valign="top">
+<h3>🎯 LLM Fine-Tuning</h3>
+<p>QLoRA and PEFT, evaluated on held-out data</p>
+</td>
+</tr>
+</table>
 
 <div align="center">
 
@@ -35,6 +47,8 @@ I’m an **AI Engineer** from Hyderabad who builds and deploys practical **Gener
 | Projects built | Intent accuracy<br><sub>Support LLM</sub> | Recall@4<br><sub>AgentDesk</sub> | Test coverage<br><sub>AgentDesk</sub> |
 
 </div>
+
+> 🤝 **Open to AI Engineer roles** and ML/AI collaborations.
 
 ## 🚀 Featured Projects
 
@@ -88,21 +102,36 @@ I’m an **AI Engineer** from Hyderabad who builds and deploys practical **Gener
 
 ## 💼 Experience
 
-```text
-$ git log --career
+### 🔹 AI/ML Intern · Nexvia Technologies
+`Oct 2026 – Nov 2026`
 
-● Oct – Nov 2026   AI/ML Intern @ Nexvia Technologies
-│   + real-time fraud detection: 95%+ recall, under 100 ms
-│   + autonomous driving perception: 30+ FPS
-│
-● Sep – Nov 2026   AI/ML Intern @ iHub-Data, IIIT Hyderabad
-│   + LLM apps with LangChain and LangGraph
-│   + 90%+ SQL accuracy
-│
-● Feb – Aug 2026   AI/ML Program Associate @ iHub-Data, IIIT Hyderabad
-    + 24-week program
-    + 4 end-to-end AI projects
-```
+- Engineered **real-time fraud detection** with XGBoost, PyTorch Geometric, Kafka and FastAPI: **95%+ recall** at **under 100 ms** latency.
+- Built an **autonomous driving perception stack** in CARLA with YOLO, ByteTrack and MiDaS, cutting latency by **40%** to reach **30+ FPS**.
+- Developed a **bounded dual-stream RAG** pipeline with two parallel retrieval streams.
+
+`XGBoost` `PyTorch Geometric` `Kafka` `YOLO` `TensorRT`
+
+---
+
+### 🔹 AI/ML Intern · iHub-Data, IIIT Hyderabad
+`Sep 2026 – Nov 2026`
+
+- Developed **LLM applications** with LangChain and LangGraph, including a RAG assistant validated on **20+ documents**.
+- Deployed **3 AI projects** with live demos on Vercel and Render.
+- Benchmarked **50+ queries**: **90%+ SQL accuracy** with a **2.5 s** average response.
+
+`Python` `FastAPI` `LangChain` `LangGraph`
+
+---
+
+### 🔹 AI/ML Program Associate · iHub-Data, IIIT Hyderabad
+`Feb 2026 – Aug 2026`
+
+- Completed a **24-week in-person** AI/ML training program and delivered **4 end-to-end projects**.
+- Built face-recognition attendance (**95%+ accuracy**), an AI gym coach (**90%+ rep-counting accuracy**) and a resume ATS analyzer (**85% match accuracy**).
+- Created a **Neural Style Transfer** model using VGG19 features.
+
+`PyTorch` `OpenCV` `MediaPipe` `Streamlit`
 
 ## 🧰 Technical Skills
 
